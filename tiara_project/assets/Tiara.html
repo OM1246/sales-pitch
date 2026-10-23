@@ -1,0 +1,1417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SRIAS Tiara | 2-Slide Sales Pitch Presentation</title>
+  <meta name="description" content="SRIAS Tiara by SRIAS Life Spaces & SAS Infra. Premium 2, 3 & 3.5 BHK apartments in Bachupally, Hyderabad. Executive 2-Slide Sales Pitch.">
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       EXECUTIVE 2-SLIDE PRESENTATION (ZERO / MINIMAL SCROLLING)
+       Theme: Luxury White & Green | Center-Aligned
+       ========================================================================== */
+    :root {
+      --bg-white: #ffffff;
+      --bg-surface: #f6faf4;
+      --bg-surface-tint: #edf6eb;
+      --border-light: #d8e8d4;
+      --border-accent: #bddbb7;
+      --border-highlight: #357624;
+
+      --text-dark: #122410;
+      --text-forest: #1b3d16;
+      --text-body: #3c5039;
+      --text-muted: #5e735b;
+
+      --green-primary: #2d6b20;
+      --green-hover: #215217;
+      --green-leaf: #498e31;
+      --gold-accent: #8e6d23;
+      --gold-bg: #fcf9ee;
+      --gold-border: #e8d9a8;
+
+      --shadow-sm: 0 4px 12px rgba(18, 36, 16, 0.04);
+      --shadow-md: 0 8px 24px rgba(18, 36, 16, 0.08);
+
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --radius-full: 9999px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+      background: var(--bg-white);
+      color: var(--text-dark);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      text-align: center;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a, button {
+      font-family: inherit;
+      text-decoration: none;
+      color: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      transition: all 0.2s ease;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* ==========================================================================
+       PRESENTATION DECK HEADER & CONTROLS
+       ========================================================================== */
+    .deck-header {
+      background: var(--bg-white);
+      border-bottom: 1.5px solid var(--border-light);
+      padding: 0.75rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(18, 36, 16, 0.03);
+    }
+
+    .deck-header-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .deck-left-brand {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .back-portfolio-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.38rem 0.85rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--green-primary);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-full);
+      transition: all 0.2s ease;
+    }
+
+    .back-portfolio-btn:hover {
+      background: var(--green-primary);
+      color: #ffffff;
+      border-color: var(--green-primary);
+      transform: translateX(-2px);
+    }
+
+    .deck-logos {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .logo-tiara {
+      height: 44px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .logo-divider {
+      width: 1px;
+      height: 24px;
+      background: var(--border-accent);
+    }
+
+    .logo-srias {
+      height: 24px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    /* Slide Switcher */
+    .deck-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .deck-nav-pills {
+      display: inline-flex;
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-full);
+      padding: 0.2rem;
+      gap: 0.2rem;
+    }
+
+    .nav-tab-btn {
+      padding: 0.4rem 1.1rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-forest);
+      border-radius: var(--radius-full);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .nav-tab-btn:hover {
+      color: var(--green-primary);
+    }
+
+    .nav-tab-btn.active {
+      background: var(--green-primary);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(45, 107, 32, 0.25);
+    }
+
+    .nav-arrow-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      color: var(--text-forest);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    .nav-arrow-btn:hover:not(:disabled) {
+      background: var(--green-primary);
+      color: #ffffff;
+      border-color: var(--green-primary);
+    }
+
+    .nav-arrow-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    /* ==========================================================================
+       SLIDE VIEWPORT & SLIDES (TIGHT & COMPACT, ZERO NEED FOR LONG SCROLL)
+       ========================================================================== */
+    .deck-stage {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .pitch-slide {
+      display: none;
+      width: 100%;
+      padding: 2rem 0 2.5rem;
+      animation: fadeIn 0.3s ease-in-out;
+    }
+
+    .pitch-slide.active-slide {
+      display: block;
+    }
+
+    /* Slide 1 Presentation Layout */
+    #slide1View {
+      position: relative;
+      background: var(--bg-white);
+    }
+
+    .slide1-image-box {
+      max-width: 1040px;
+      margin: 0 auto 1.5rem;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1.5px solid var(--border-light);
+      box-shadow: var(--shadow-md);
+      background: var(--bg-surface);
+    }
+
+    .slide1-image-box img {
+      width: 100%;
+      height: auto;
+      max-height: 380px;
+      object-fit: cover;
+      display: block;
+    }
+
+    #slide1View .hero-intro-card {
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem 1.75rem 1.25rem;
+      margin: 0 auto 1.5rem;
+      max-width: 1040px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    #slide1View .slide-badge-compact {
+      background: #ffffff;
+      border: 1px solid var(--border-accent);
+      box-shadow: var(--shadow-sm);
+    }
+
+    #slide1View .spec-box-compact {
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-light);
+      box-shadow: var(--shadow-sm);
+    }
+
+    #slide1View .spec-box-compact:hover {
+      background: #ffffff;
+      border-color: var(--border-highlight);
+      transform: translateY(-2px);
+    }
+
+    #slide1View .links-panel-compact {
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-accent);
+      box-shadow: var(--shadow-sm);
+    }
+
+    #slide1View .link-card-mini {
+      background: #ffffff;
+      border: 1.5px solid var(--border-light);
+    }
+
+    #slide1View .link-card-mini.offer-mini {
+      background: #fcf9ee;
+      border-color: var(--gold-border);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .slide-badge-compact {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.3rem 0.9rem;
+      background: var(--bg-surface-tint);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-full);
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--green-primary);
+      margin-bottom: 0.85rem;
+    }
+
+    .slide-badge-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--green-leaf);
+    }
+
+    .slide-h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 3.8vw, 3rem);
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--text-dark);
+      letter-spacing: -0.015em;
+      margin-bottom: 0.75rem;
+    }
+
+    .slide-h1 span.green {
+      color: var(--green-primary);
+      font-style: italic;
+    }
+
+    .slide-lead-p {
+      font-size: 1.02rem;
+      line-height: 1.6;
+      color: var(--text-body);
+      max-width: 820px;
+      margin: 0 auto 1.5rem;
+    }
+
+    /* Compact 5-Spec Strip */
+    .specs-strip-compact {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 0.75rem;
+      max-width: 1040px;
+      margin: 0 auto 1.5rem;
+    }
+
+    .spec-box-compact {
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 0.85rem 0.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s ease;
+    }
+
+    .spec-box-compact:hover {
+      border-color: var(--border-highlight);
+      background: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    .spec-num {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      line-height: 1.1;
+      margin-bottom: 0.15rem;
+    }
+
+    .spec-text {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       SLIDE 1: WHERE ARE THE LINKS SHOWING (4 COMPACT LINK CARDS)
+       ========================================================================== */
+    .links-panel-compact {
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      max-width: 1040px;
+      margin: 0 auto 1.5rem;
+    }
+
+    .links-panel-title {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 0.25rem;
+    }
+
+    .links-panel-subtitle {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .links-grid-compact {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    .link-card-mini {
+      background: var(--bg-white);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.2s ease;
+    }
+
+    .link-card-mini:hover {
+      border-color: var(--border-highlight);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .link-tag-mini {
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--green-primary);
+      background: var(--bg-surface-tint);
+      border: 1px solid var(--border-accent);
+      padding: 0.15rem 0.6rem;
+      border-radius: var(--radius-full);
+      margin-bottom: 0.5rem;
+    }
+
+    .link-title-mini {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 0.3rem;
+    }
+
+    .link-desc-mini {
+      font-size: 0.82rem;
+      color: var(--text-body);
+      margin-bottom: 0.75rem;
+      line-height: 1.45;
+    }
+
+    .link-slot-mini {
+      width: 100%;
+      background: var(--bg-surface);
+      border: 1.5px dashed var(--green-leaf);
+      border-radius: var(--radius-sm);
+      padding: 0.5rem 0.75rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.76rem;
+      color: var(--text-forest);
+      word-break: break-all;
+      margin-bottom: 0.85rem;
+    }
+
+    .btn-action-mini {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.6rem 1.4rem;
+      background: var(--green-primary);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      border-radius: var(--radius-full);
+      width: 100%;
+      max-width: 230px;
+    }
+
+    .btn-action-mini:hover {
+      background: var(--green-hover);
+    }
+
+    /* Offer tile highlight */
+    .link-card-mini.offer-mini {
+      background: var(--gold-bg);
+      border-color: var(--gold-border);
+    }
+
+    .link-card-mini.offer-mini .link-tag-mini {
+      color: var(--gold-accent);
+      background: #ffffff;
+      border-color: var(--gold-border);
+    }
+
+    .link-card-mini.offer-mini .link-slot-mini {
+      background: #ffffff;
+      border-color: var(--gold-accent);
+      color: #5d4610;
+    }
+
+    .link-card-mini.offer-mini .btn-action-mini {
+      background: var(--gold-accent);
+    }
+
+    .link-card-mini.offer-mini .btn-action-mini:hover {
+      background: #735719;
+    }
+
+    /* Slide Switcher Footer Trigger */
+    .slide-footer-nav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .btn-slide-next {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1.6rem;
+      background: var(--green-primary);
+      color: #ffffff;
+      font-size: 0.86rem;
+      font-weight: 700;
+      border-radius: var(--radius-full);
+      box-shadow: 0 4px 14px rgba(45, 107, 32, 0.25);
+    }
+
+    .btn-slide-next:hover {
+      background: var(--green-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-slide-prev {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1.6rem;
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-accent);
+      color: var(--text-forest);
+      font-size: 0.86rem;
+      font-weight: 700;
+      border-radius: var(--radius-full);
+    }
+
+    .btn-slide-prev:hover {
+      background: #ffffff;
+      border-color: var(--green-primary);
+    }
+
+    /* ==========================================================================
+       SLIDE 2: 3-COLUMN COMPACT LAYOUT (NO SCROLLING)
+       ========================================================================== */
+    .slide-2-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+      max-width: 1060px;
+      margin: 0 auto 1.5rem;
+      text-align: center;
+    }
+
+    .column-box {
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.5rem 1.15rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: all 0.2s ease;
+    }
+
+    .column-box:hover {
+      border-color: var(--border-highlight);
+      background: #ffffff;
+    }
+
+    .column-tag {
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--green-primary);
+      background: var(--bg-surface-tint);
+      border: 1px solid var(--border-accent);
+      padding: 0.15rem 0.6rem;
+      border-radius: var(--radius-full);
+      margin-bottom: 0.75rem;
+    }
+
+    .column-title {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 0.85rem;
+      line-height: 1.2;
+    }
+
+    /* Config pill list */
+    .config-pills {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .config-card-mini {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 0.65rem 0.85rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .config-card-mini strong {
+      font-size: 0.95rem;
+      color: var(--text-dark);
+    }
+
+    .config-card-mini span {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--green-primary);
+    }
+
+    /* Amenities compact */
+    .amenities-compact-list {
+      list-style: none;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      text-align: left;
+    }
+
+    .amenities-compact-list li {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 0.55rem 0.75rem;
+      font-size: 0.8rem;
+      line-height: 1.4;
+      color: var(--text-body);
+    }
+
+    .amenities-compact-list li strong {
+      color: var(--green-primary);
+      display: block;
+      font-size: 0.82rem;
+      margin-bottom: 0.15rem;
+    }
+
+    /* Why Bachupally compact */
+    .why-compact-list {
+      list-style: none;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      text-align: left;
+    }
+
+    .why-compact-list li {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 0.55rem 0.75rem;
+      font-size: 0.8rem;
+      line-height: 1.4;
+      color: var(--text-body);
+    }
+
+    .why-compact-list li strong {
+      color: var(--text-dark);
+      display: block;
+      font-size: 0.82rem;
+      margin-bottom: 0.15rem;
+    }
+
+    .why-compact-list li strong span.num {
+      color: var(--green-primary);
+      font-weight: 800;
+    }
+
+    /* Compact Developer Card */
+    .developer-compact-strip {
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.5rem;
+      max-width: 1060px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      text-align: left;
+    }
+
+    .dev-logo-mini {
+      height: 42px;
+      width: auto;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .dev-content-mini {
+      font-size: 0.86rem;
+      color: var(--text-body);
+      line-height: 1.6;
+    }
+
+    .dev-content-mini strong {
+      color: var(--text-forest);
+    }
+
+    /* Bottom Status Bar */
+    .deck-bottom-bar {
+      background: var(--bg-white);
+      border-top: 1px solid var(--border-light);
+      padding: 0.65rem 0;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Media Modal Viewer Lightbox (Video & Brochure) */
+    .media-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(18, 36, 16, 0.88);
+      backdrop-filter: blur(8px);
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+    }
+
+    .media-modal.open {
+      display: flex;
+    }
+
+    .media-modal-card {
+      background: var(--bg-white);
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 920px;
+      overflow: hidden;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+      display: flex;
+      flex-direction: column;
+      max-height: 92vh;
+      border: 1px solid var(--border-light);
+    }
+
+    .media-modal-header {
+      padding: 0.9rem 1.4rem;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .media-modal-title {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .media-modal-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      font-size: 1.4rem;
+      line-height: 1;
+      color: var(--text-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .media-modal-close:hover {
+      background: var(--green-primary);
+      color: #ffffff;
+      border-color: var(--green-primary);
+    }
+
+    .media-modal-body {
+      padding: 0.75rem;
+      background: #0d1a0b;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow-y: auto;
+    }
+
+    .media-modal-footer {
+      padding: 0.75rem 1.4rem;
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 900px) {
+      .specs-strip-compact {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .links-grid-compact {
+        grid-template-columns: 1fr;
+      }
+      .slide-2-row {
+        grid-template-columns: 1fr;
+      }
+      .developer-compact-strip {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .specs-strip-compact {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .deck-header-content {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==========================================================================
+       PRESENTATION DECK HEADER & CONTROLS
+       ========================================================================== -->
+  <header class="deck-header">
+    <div class="container">
+      <div class="deck-header-content">
+        
+        <!-- Left: Back to Portfolio & Brand Logo -->
+        <div class="deck-left-brand">
+          <a href="../../index.html" class="back-portfolio-btn" title="Return to Projects Portfolio">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            <span>All Projects</span>
+          </a>
+          <div class="logo-divider"></div>
+          <div class="deck-logos">
+            <img src="tiara-logo-dark.png" onerror="if(!this.dataset.failed){this.dataset.failed=1;this.src='assets/tiara-logo-dark.png';}" alt="Tiara by SRIAS Life Spaces" class="logo-tiara">
+          </div>
+        </div>
+
+        <!-- 2-Slide Tabs with Prev / Next Arrow Keys -->
+        <nav class="deck-nav" aria-label="Slide Deck Navigation">
+          <button type="button" class="nav-arrow-btn" id="btnPrevTop" aria-label="Previous Slide" disabled>&larr;</button>
+          
+          <div class="deck-nav-pills">
+            <button type="button" class="nav-tab-btn active" id="tabBtn1" onclick="switchSlide(1)">
+              <span>01</span> &bull; <span>Overview &amp; Links</span>
+            </button>
+            <button type="button" class="nav-tab-btn" id="tabBtn2" onclick="switchSlide(2)">
+              <span>02</span> &bull; <span>Residences &amp; Amenities</span>
+            </button>
+          </div>
+
+          <button type="button" class="nav-arrow-btn" id="btnNextTop" aria-label="Next Slide">&rarr;</button>
+        </nav>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       SLIDE STAGE (EXACTLY 2 SLIDES)
+       ========================================================================== -->
+  <main class="deck-stage">
+    
+    <!-- ========================================================================
+         SLIDE 1: OVERVIEW, SPECS & THE 4 LINKS (COMPACT, NO SCROLLING)
+         ======================================================================== -->
+    <section class="pitch-slide active-slide" id="slide1View" aria-label="Slide 1: Project Overview & Links">
+      <div class="container">
+        
+        <!-- Slide Badge -->
+        <div class="slide-badge-compact">
+          <span class="slide-badge-dot"></span>
+          <span>Slide 01 of 02 &bull; Project Overview &amp; Links</span>
+        </div>
+
+        <!-- Slide 1 Image Prominently Displayed at Top -->
+        <div class="slide1-image-box">
+          <img src="image.png" alt="SRIAS Tiara, Bachupally, Hyderabad">
+        </div>
+
+        <!-- All Contents Below Image: Project Headline & About -->
+        <div class="hero-intro-card">
+          <h1 class="slide-h1">
+            Tiara: <span class="green">Premium apartments in Bachupally, Hyderabad.</span>
+          </h1>
+
+          <p class="slide-lead-p" style="margin-bottom: 0;">
+            <strong>SRIAS Tiara</strong> is a large, under-construction residential apartment project by <strong>SRIAS Life Spaces</strong>, positioned around the idea of combining modern apartment living, community amenities and nature-inspired spaces.
+          </p>
+        </div>
+
+        <!-- Compact Specifications Matrix (Strictly User Content) -->
+        <div class="specs-strip-compact">
+          <div class="spec-box-compact">
+            <div class="spec-num">9.5 Acre</div>
+            <div class="spec-text">Land Parcel</div>
+          </div>
+          <div class="spec-box-compact">
+            <div class="spec-num">4 Towers</div>
+            <div class="spec-text">Total Tower</div>
+          </div>
+          <div class="spec-box-compact">
+            <div class="spec-num">G + 18</div>
+            <div class="spec-text">Total Storey</div>
+          </div>
+          <div class="spec-box-compact">
+            <div class="spec-num">3 Floor</div>
+            <div class="spec-text">Parking</div>
+          </div>
+          <div class="spec-box-compact">
+            <div class="spec-num">March 2028</div>
+            <div class="spec-text">Possession Time Line</div>
+          </div>
+        </div>
+
+        <!-- WHERE ARE THE LINKS SHOWING: 4 DEDICATED SLOTS -->
+        <div class="links-panel-compact">
+          <h2 class="links-panel-title">Project Links &amp; Documents</h2>
+          <p class="links-panel-subtitle">
+            All 4 document and media slots are ready below. Provide your URLs or files to attach them directly.
+          </p>
+
+          <div class="links-grid-compact">
+            
+            <!-- 1. Google Map Link -->
+            <div class="link-card-mini">
+              <span class="link-tag-mini">Location Link</span>
+              <h3 class="link-title-mini">Google Map Link -</h3>
+              <p class="link-desc-mini">
+                Direct navigation link to SRIAS Tiara site in Bachupally, Hyderabad.
+              </p>
+              <div class="link-slot-mini">
+                https://maps.google.com/?q=Tiara+Bachupally+Hyderabad
+              </div>
+              <a href="https://maps.google.com/?q=Tiara+Bachupally+Hyderabad" target="_blank" rel="noopener noreferrer" class="btn-action-mini">
+                <span>Open in Google Maps</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+              </a>
+            </div>
+
+            <!-- 2. Sample Flat Video Link -->
+            <div class="link-card-mini" style="cursor: pointer;" onclick="openVideoModal()">
+              <span class="link-tag-mini">Virtual Tour</span>
+              <h3 class="link-title-mini">Sample Flat Video Link</h3>
+              <p class="link-desc-mini">
+                Virtual walkthrough video showing the model flat interiors &amp; finishes.
+              </p>
+              <div class="link-slot-mini" style="color: var(--green-primary); font-weight: 600;">
+                assets/tiara-sample-flat-video.mp4 &bull; 3m 23s
+              </div>
+              <button type="button" class="btn-action-mini">
+                <span>Watch Sample Flat Video</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </button>
+            </div>
+
+            <!-- 3. Brochure Link -->
+            <div class="link-card-mini" style="cursor: pointer;" onclick="openBrochureModal()">
+              <span class="link-tag-mini">Project Document</span>
+              <h3 class="link-title-mini">Brochure Link</h3>
+              <p class="link-desc-mini">
+                Official project brochure with master layouts and floor plan drawings.
+              </p>
+              <div class="link-slot-mini" style="color: var(--green-primary); font-weight: 600;">
+                assets/Tiara_Main_Brochure.pdf &bull; Official PDF
+              </div>
+              <button type="button" class="btn-action-mini">
+                <span>View &amp; Download Brochure</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              </button>
+            </div>
+
+            <!-- 4. Offer -->
+            <div class="link-card-mini offer-mini" style="cursor: pointer;" onclick="openOfferModal()">
+              <span class="link-tag-mini">Exclusive Offer</span>
+              <h3 class="link-title-mini">Offer :</h3>
+              <p class="link-desc-mini">
+                Pre-launch price advantage, early booking benefits &amp; flexible payment plan.
+              </p>
+              <div class="link-slot-mini" style="color: var(--gold-accent); font-weight: 600;">
+                Pre-Launch Advantage &bull; Flexible Construction Plan
+              </div>
+              <button type="button" class="btn-action-mini">
+                <span>View Offer Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Next Slide Action -->
+        <div class="slide-footer-nav">
+          <button type="button" class="btn-slide-next" onclick="switchSlide(2)">
+            <span>Next: Slide 2 (Residences &amp; Amenities)</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         SLIDE 2: CONFIGURATIONS, AMENITIES & LOCATION (COMPACT, NO SCROLLING)
+         ======================================================================== -->
+    <section class="pitch-slide" id="slide2View" aria-label="Slide 2: Residences, Amenities & Strategic Location">
+      <div class="container">
+        
+        <!-- Slide Badge -->
+        <div class="slide-badge-compact">
+          <span class="slide-badge-dot"></span>
+          <span>Slide 02 of 02 &bull; Residences, Amenities &amp; Location</span>
+        </div>
+
+        <!-- Slide 2 Title -->
+        <h2 class="slide-h1">
+          Configurations, <span class="green">Amenities &amp; Strategic Highlights</span>
+        </h2>
+        <p class="slide-lead-p" style="margin-bottom: 1.25rem;">
+          Detailed residence configurations, 60,000 sq. ft. community facilities, and strategic Bachupally growth drivers.
+        </p>
+
+        <!-- 3-Column Compact Presentation Grid -->
+        <div class="slide-2-row">
+          
+          <!-- Column 1: Configuration & Availability -->
+          <div class="column-box">
+            <span class="column-tag">Apartment Plans</span>
+            <h3 class="column-title">Configuration &amp; Availability</h3>
+            <div class="config-pills">
+              <div class="config-card-mini">
+                <div>
+                  <strong>2 BHK</strong>
+                  <div style="font-size: 0.72rem; color: var(--text-muted);">Carpet Area</div>
+                </div>
+                <span>1290 Sq. Ft.</span>
+              </div>
+              <div class="config-card-mini">
+                <div>
+                  <strong>3 BHK</strong>
+                  <div style="font-size: 0.72rem; color: var(--text-muted);">Sizes Available</div>
+                </div>
+                <span style="font-size: 0.78rem;">1670, 1685, 1840, 1860</span>
+              </div>
+              <div class="config-card-mini">
+                <div>
+                  <strong>3.5 BHK</strong>
+                  <div style="font-size: 0.72rem; color: var(--text-muted);">Signature Layout</div>
+                </div>
+                <span>Premium Suites</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: 60,000 SFT Clubhouse & Amenities -->
+          <div class="column-box">
+            <span class="column-tag">Clubhouse &amp; Recreation</span>
+            <h3 class="column-title">60,000 sq. ft. Clubhouse</h3>
+            <ul class="amenities-compact-list">
+              <li>
+                <strong>Fitness and sports:</strong>
+                Outdoor gym, multi-court, paddle tennis, net cricket, box cricket.
+              </li>
+              <li>
+                <strong>Family facilities:</strong>
+                Toddler & children's play areas, parent seating, interactive games.
+              </li>
+              <li>
+                <strong>Outdoor recreation:</strong>
+                Jogging/walking tracks, hammock garden, skating rink, landscaped spaces.
+              </li>
+              <li>
+                <strong>Social spaces:</strong>
+                Open-air theatre, hobby pavilion and social gathering areas.
+              </li>
+              <li>
+                <strong>Pet-friendly facilities:</strong>
+                A designated pet park.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Why Invest in Bachupally -->
+          <div class="column-box">
+            <span class="column-tag">Strategic Location</span>
+            <h3 class="column-title">Why Invest in Bachupally</h3>
+            <ul class="why-compact-list">
+              <li>
+                <strong><span class="num">1.</span> Connectivity to IT employment hubs:</strong>
+                Road connectivity towards Miyapur, Kukatpally, Financial District and HITEC City.
+              </li>
+              <li>
+                <strong><span class="num">2.</span> Educational institutions nearby:</strong>
+                Schools and educational facilities supporting family living and rental demand.
+              </li>
+              <li>
+                <strong><span class="num">4.</span> Access to everyday conveniences:</strong>
+                Shopping, healthcare, supermarkets and daily necessities nearby.
+              </li>
+              <li>
+                <strong><span class="num">5.</span> Options for long-term investment:</strong>
+                Rental income or long-term capital appreciation potential.
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Developer Strip: SRIAS Life Spaces & SAS Infra -->
+        <div class="developer-compact-strip">
+          <img src="srias-sas-logo-dark.png" onerror="if(!this.dataset.failed){this.dataset.failed=1;this.src='assets/srias-sas-logo-dark.png';}" alt="SRIAS Life Spaces & SAS Infra" class="dev-logo-mini">
+          <div class="dev-content-mini">
+            <strong>SRIAS Life Spaces</strong> is a Hyderabad-based real estate developer associated with <strong>SAS Infra</strong>. The company focuses on premium residential properties, luxury apartments, gated communities and villas, with an emphasis on modern architecture, quality construction and lifestyle amenities.
+          </div>
+        </div>
+
+        <!-- Navigation Action Buttons -->
+        <div class="slide-footer-nav">
+          <button type="button" class="btn-slide-prev" onclick="switchSlide(1)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            <span>Previous: Slide 1 (Overview &amp; Links)</span>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================================
+       BOTTOM STATUS BAR
+       ========================================================================== -->
+  <footer class="deck-bottom-bar">
+    <div class="container">
+      <strong>SRIAS Tiara</strong> &bull; Bachupally, Hyderabad &bull; 9.5 Acres &bull; 4 Towers &bull; Possession: March 2028 &bull; Developed by SRIAS Life Spaces &amp; SAS Infra
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       MEDIA MODALS (VIDEO, BROCHURE & OFFER LIGHTBOX VIEWERS)
+       ========================================================================== -->
+  
+  <!-- 1. Video Lightbox Modal -->
+  <div class="media-modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="media-modal-card">
+      <div class="media-modal-header">
+        <div class="media-modal-title">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          <span id="videoModalTitle">SRIAS Tiara &bull; Sample Flat Walkthrough</span>
+        </div>
+        <button type="button" class="media-modal-close" onclick="closeVideoModal()" aria-label="Close video">&times;</button>
+      </div>
+      <div class="media-modal-body">
+        <video id="sampleFlatVideo" controls playsinline preload="metadata" style="width: 100%; max-height: 70vh; border-radius: 8px; background: #000;">
+          <source src="tiara-sample-flat-video.mp4" type="video/mp4">
+          <source src="assets/tiara-sample-flat-video.mp4" type="video/mp4">
+          Your browser does not support HTML5 video.
+        </video>
+      </div>
+      <div class="media-modal-footer">
+        <span>Model Flat Walkthrough Video &bull; 848x480 &bull; Duration: 3m 23s</span>
+        <a href="tiara-sample-flat-video.mp4" target="_blank" download class="btn-action-mini" style="width: auto; padding: 0.45rem 1.2rem; font-size: 0.8rem;">
+          <span>Download Video (MP4)</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Brochure Viewer Modal -->
+  <div class="media-modal" id="brochureModal" role="dialog" aria-modal="true" aria-labelledby="brochureModalTitle">
+    <div class="media-modal-card" style="max-width: 960px;">
+      <div class="media-modal-header">
+        <div class="media-modal-title">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          <span id="brochureModalTitle">SRIAS Tiara &bull; Official Project Brochure</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 0.75rem;">
+          <a href="Tiara_Main_Brochure.pdf" target="_blank" download class="btn-action-mini" style="width: auto; padding: 0.4rem 1rem; font-size: 0.78rem;">
+            <span>Download PDF</span>
+          </a>
+          <button type="button" class="media-modal-close" onclick="closeBrochureModal()" aria-label="Close brochure">&times;</button>
+        </div>
+      </div>
+      <div class="media-modal-body" style="background: #eef2eb; padding: 0.5rem;">
+        <iframe id="brochureFrame" src="Tiara_Main_Brochure.pdf" style="width: 100%; height: 72vh; border: none; border-radius: 8px; background: #ffffff;"></iframe>
+      </div>
+      <div class="media-modal-footer">
+        <span>Official Tiara Print Brochure &bull; Master Plan, Tower Views &amp; Floor Drawings</span>
+        <a href="Tiara_Main_Brochure.pdf" target="_blank" rel="noopener noreferrer" style="color: var(--green-primary); font-weight: 700; text-decoration: underline;">
+          Open in Full Browser Tab &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Special Offer Modal -->
+  <div class="media-modal" id="offerModal" role="dialog" aria-modal="true" aria-labelledby="offerModalTitle">
+    <div class="media-modal-card" style="max-width: 620px;">
+      <div class="media-modal-header" style="background: var(--gold-bg); border-color: var(--gold-border);">
+        <div class="media-modal-title" style="color: var(--gold-accent);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+          <span id="offerModalTitle">SRIAS Tiara &bull; Exclusive Launch Offer</span>
+        </div>
+        <button type="button" class="media-modal-close" onclick="closeOfferModal()" aria-label="Close offer">&times;</button>
+      </div>
+      <div class="media-modal-body" style="background: #ffffff; padding: 1.75rem 1.5rem; text-align: center; color: var(--text-dark);">
+        <div style="font-size: 0.82rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-accent); margin-bottom: 0.5rem;">
+          Special Launch Advantages
+        </div>
+        <h4 style="font-family: var(--font-serif); font-size: 1.85rem; color: var(--text-dark); margin-bottom: 1rem;">
+          Pre-Launch Booking Benefits
+        </h4>
+        <div style="background: var(--gold-bg); border: 1.5px dashed var(--gold-accent); border-radius: 12px; padding: 1.25rem; text-align: left; margin-bottom: 1.25rem;">
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.65rem; font-size: 0.92rem; color: var(--text-body);">
+            <li style="display: flex; gap: 0.5rem;">
+              <span style="color: var(--gold-accent); font-weight: bold;">&bull;</span>
+              <span><strong>Pre-Launch Pricing Advantage:</strong> Preferential rates for early registrants.</span>
+            </li>
+            <li style="display: flex; gap: 0.5rem;">
+              <span style="color: var(--gold-accent); font-weight: bold;">&bull;</span>
+              <span><strong>Flexible Construction Plan:</strong> Construction-linked milestone payment options.</span>
+            </li>
+            <li style="display: flex; gap: 0.5rem;">
+              <span style="color: var(--gold-accent); font-weight: bold;">&bull;</span>
+              <span><strong>Priority Unit Allocation:</strong> First choice of premium floor levels and views.</span>
+            </li>
+          </ul>
+        </div>
+        <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5;">
+          Possession Timeline: March 2028 &bull; Project under active construction in Bachupally, Hyderabad.
+        </p>
+      </div>
+      <div class="media-modal-footer">
+        <span>Offer applicable for limited initial inventory</span>
+        <button type="button" class="btn-action-mini" onclick="closeOfferModal()" style="width: auto; padding: 0.4rem 1.2rem; font-size: 0.8rem;">
+          <span>Close</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       DECK LOGIC (SLIDE 1 & SLIDE 2 TOGGLE + MODAL CONTROLS + KEYBOARD ARROW)
+       ========================================================================== -->
+  <script>
+    let currentSlide = 1;
+
+    function switchSlide(slideNum) {
+      currentSlide = slideNum;
+      
+      const s1 = document.getElementById('slide1View');
+      const s2 = document.getElementById('slide2View');
+      const tab1 = document.getElementById('tabBtn1');
+      const tab2 = document.getElementById('tabBtn2');
+      const btnPrev = document.getElementById('btnPrevTop');
+      const btnNext = document.getElementById('btnNextTop');
+
+      if (slideNum === 1) {
+        s1.classList.add('active-slide');
+        s2.classList.remove('active-slide');
+        tab1.classList.add('active-slide', 'active');
+        tab2.classList.remove('active-slide', 'active');
+        btnPrev.disabled = true;
+        btnNext.disabled = false;
+      } else {
+        s2.classList.add('active-slide');
+        s1.classList.remove('active-slide');
+        tab2.classList.add('active-slide', 'active');
+        tab1.classList.remove('active-slide', 'active');
+        btnPrev.disabled = false;
+        btnNext.disabled = true;
+      }
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.getElementById('btnPrevTop').addEventListener('click', () => switchSlide(1));
+    document.getElementById('btnNextTop').addEventListener('click', () => switchSlide(2));
+
+    // Video Modal Handlers
+    const videoModal = document.getElementById('videoModal');
+    const sampleFlatVideo = document.getElementById('sampleFlatVideo');
+    function openVideoModal() {
+      videoModal.classList.add('open');
+      sampleFlatVideo.play().catch(() => {});
+    }
+    function closeVideoModal() {
+      videoModal.classList.remove('open');
+      sampleFlatVideo.pause();
+    }
+
+    // Brochure Modal Handlers
+    const brochureModal = document.getElementById('brochureModal');
+    function openBrochureModal() {
+      brochureModal.classList.add('open');
+    }
+    function closeBrochureModal() {
+      brochureModal.classList.remove('open');
+    }
+
+    // Offer Modal Handlers
+    const offerModal = document.getElementById('offerModal');
+    function openOfferModal() {
+      offerModal.classList.add('open');
+    }
+    function closeOfferModal() {
+      offerModal.classList.remove('open');
+    }
+
+    // Close on backdrop click
+    [videoModal, brochureModal, offerModal].forEach(modal => {
+      modal.addEventListener('click', function(e) {
+        if (e.target === modal) {
+          closeVideoModal();
+          closeBrochureModal();
+          closeOfferModal();
+        }
+      });
+    });
+
+    // Keyboard navigation (Left / Right arrow keys & Escape)
+    window.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        closeVideoModal();
+        closeBrochureModal();
+        closeOfferModal();
+        return;
+      }
+
+      // Only navigate slides if no modal is open
+      if (!videoModal.classList.contains('open') && !brochureModal.classList.contains('open') && !offerModal.classList.contains('open')) {
+        if (e.key === 'ArrowRight' || e.key === 'PageDown') {
+          switchSlide(2);
+        } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+          switchSlide(1);
+        }
+      }
+    });
+  </script>
+
+</body>
+</html>

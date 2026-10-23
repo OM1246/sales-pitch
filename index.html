@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SRIAS Life Spaces &amp; SAS Infra | Projects Portfolio</title>
+  <meta name="description" content="Flagship Projects by SRIAS Life Spaces & SAS Infra: SRIAS Tiara (Bachupally) and SRIAS iWA (Puppalaguda).">
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       SRIAS PORTFOLIO DIRECTORY - LUXURY WHITE & GREEN THEME
+       ========================================================================== */
+    :root {
+      --bg-white: #ffffff;
+      --bg-surface: #f6faf4;
+      --bg-surface-tint: #edf6eb;
+      --border-light: #d8e8d4;
+      --border-accent: #bddbb7;
+      --border-highlight: #357624;
+
+      --text-dark: #122410;
+      --text-forest: #1b3d16;
+      --text-body: #3c5039;
+      --text-muted: #5e735b;
+
+      --green-primary: #2d6b20;
+      --green-hover: #215217;
+      --green-leaf: #498e31;
+      --gold-accent: #8e6d23;
+      --gold-bg: #fcf9ee;
+      --gold-border: #e8d9a8;
+
+      --shadow-sm: 0 4px 14px rgba(18, 36, 16, 0.05);
+      --shadow-md: 0 10px 30px rgba(18, 36, 16, 0.08);
+      --shadow-lg: 0 20px 50px rgba(18, 36, 16, 0.12);
+
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-full: 9999px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      min-height: 100%;
+      background: var(--bg-white);
+      color: var(--text-dark);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a, button {
+      font-family: inherit;
+      text-decoration: none;
+      color: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      transition: all 0.25s ease;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Top Master Header */
+    .master-header {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1.5px solid var(--border-light);
+      padding: 0.9rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 12px rgba(18, 36, 16, 0.03);
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .brand-logo-img {
+      height: 38px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .brand-divider {
+      width: 1px;
+      height: 28px;
+      background: var(--border-accent);
+    }
+
+    .brand-meta {
+      text-align: left;
+    }
+
+    .brand-meta-title {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--text-forest);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      line-height: 1.2;
+    }
+
+    .brand-meta-sub {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .header-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.4rem 1rem;
+      background: var(--bg-surface-tint);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-full);
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--green-primary);
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green-leaf);
+      box-shadow: 0 0 0 3px rgba(73, 142, 49, 0.2);
+    }
+
+    /* Projects Directory Main View */
+    .projects-section {
+      padding: 3.5rem 0 3.5rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .section-header-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 2rem;
+      border-bottom: 1.5px solid var(--border-light);
+      padding-bottom: 1rem;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      letter-spacing: -0.01em;
+    }
+
+    .section-subtitle {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: 0.25rem;
+    }
+
+    .section-count {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--green-primary);
+      background: var(--bg-surface-tint);
+      padding: 0.3rem 0.85rem;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-accent);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2.2rem;
+    }
+
+    /* Project Card */
+    .project-card {
+      background: #ffffff;
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: all 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+      position: relative;
+      cursor: pointer;
+    }
+
+    .project-card:hover {
+      border-color: var(--border-highlight);
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    /* Media Box */
+    .card-media-box {
+      position: relative;
+      width: 100%;
+      height: 270px;
+      overflow: hidden;
+      background: #112210;
+    }
+
+    .card-media-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .project-card:hover .card-media-box img {
+      transform: scale(1.05);
+    }
+
+    .card-badge-top {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.85rem;
+      background: rgba(18, 36, 16, 0.88);
+      backdrop-filter: blur(8px);
+      color: #ffffff;
+      border-radius: var(--radius-full);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .card-location-tag {
+      position: absolute;
+      bottom: 1rem;
+      right: 1rem;
+      background: rgba(255, 255, 255, 0.95);
+      color: var(--text-dark);
+      padding: 0.3rem 0.8rem;
+      border-radius: var(--radius-full);
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    /* Card Content */
+    .card-body {
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .card-brand-lockup {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.75rem;
+    }
+
+    .card-brand-title {
+      font-family: var(--font-serif);
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      line-height: 1.15;
+    }
+
+    .card-brand-title span.accent {
+      color: var(--green-primary);
+    }
+
+    .card-dev-badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      background: var(--bg-surface);
+      padding: 0.2rem 0.6rem;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-light);
+    }
+
+    .card-subtitle {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--green-primary);
+      margin-bottom: 0.85rem;
+    }
+
+    .card-description {
+      font-size: 0.88rem;
+      color: var(--text-body);
+      line-height: 1.55;
+      margin-bottom: 1.25rem;
+      flex: 1;
+    }
+
+    /* Specifications Mini-Grid */
+    .specs-matrix {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.65rem;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 0.85rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .matrix-cell {
+      text-align: center;
+    }
+
+    .matrix-val {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      line-height: 1.1;
+    }
+
+    .matrix-lbl {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-top: 0.15rem;
+    }
+
+    /* Action Footer */
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      border-top: 1px solid var(--border-light);
+      padding-top: 1.25rem;
+    }
+
+    .timeline-pill {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .timeline-pill strong {
+      color: var(--text-dark);
+    }
+
+    .btn-launch-deck {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.6rem;
+      background: var(--green-primary);
+      color: #ffffff;
+      font-size: 0.88rem;
+      font-weight: 700;
+      border-radius: var(--radius-full);
+      box-shadow: 0 4px 14px rgba(45, 107, 32, 0.25);
+      transition: all 0.25s ease;
+    }
+
+    .project-card:hover .btn-launch-deck {
+      background: var(--green-hover);
+      transform: translateX(3px);
+      box-shadow: 0 6px 18px rgba(45, 107, 32, 0.35);
+    }
+
+    /* Master Footer */
+    .master-footer {
+      background: #0f1c0d;
+      color: #e3ebd0;
+      padding: 1.8rem 0;
+      border-top: 1px solid #1c3218;
+      text-align: center;
+      font-size: 0.84rem;
+    }
+
+    .footer-developer-brand {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    .footer-divider {
+      width: 1px;
+      height: 18px;
+      background: #3c5435;
+    }
+
+    /* ==========================================================================
+       CINEMATIC LUXURY LOADING SCREEN ANIMATION
+       ========================================================================== */
+    .loader-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      background: rgba(14, 28, 12, 0.94);
+      backdrop-filter: blur(14px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.35s ease, visibility 0.35s ease;
+    }
+
+    .loader-overlay.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .loader-card {
+      background: #ffffff;
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem 2rem;
+      max-width: 480px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5);
+      position: relative;
+      overflow: hidden;
+      transform: scale(0.94);
+      transition: transform 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+    }
+
+    .loader-overlay.active .loader-card {
+      transform: scale(1);
+    }
+
+    /* Spinning Luxury Ring */
+    .loader-ring-wrapper {
+      position: relative;
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 1.5rem;
+    }
+
+    .loader-ring-outer {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      border: 3px solid #edf6eb;
+      border-top-color: var(--green-primary);
+      border-right-color: var(--gold-accent);
+      animation: spinRing 1s linear infinite;
+    }
+
+    .loader-ring-inner {
+      position: absolute;
+      inset: 12px;
+      border-radius: 50%;
+      border: 2.5px dashed var(--border-accent);
+      animation: spinReverse 1.5s linear infinite;
+    }
+
+    .loader-icon-center {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--green-primary);
+    }
+
+    @keyframes spinRing {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    @keyframes spinReverse {
+      0% { transform: rotate(360deg); }
+      100% { transform: rotate(0deg); }
+    }
+
+    .loader-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.25rem 0.85rem;
+      background: var(--bg-surface-tint);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-full);
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--green-primary);
+      margin-bottom: 0.75rem;
+    }
+
+    .loader-project-name {
+      font-family: var(--font-serif);
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 0.35rem;
+    }
+
+    .loader-message {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+      height: 1.4em;
+    }
+
+    /* Progress bar */
+    .progress-track {
+      width: 100%;
+      height: 7px;
+      background: #edf6eb;
+      border-radius: var(--radius-full);
+      overflow: hidden;
+      margin-bottom: 0.75rem;
+    }
+
+    .progress-fill {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, var(--green-primary) 0%, var(--green-leaf) 60%, var(--gold-accent) 100%);
+      border-radius: var(--radius-full);
+      transition: width 0.15s ease-out;
+    }
+
+    .progress-stats {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    /* Responsive */
+    @media (max-width: 950px) {
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .header-content {
+        justify-content: center;
+      }
+      .card-media-box {
+        height: 220px;
+      }
+      .specs-matrix {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .card-footer {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .btn-launch-deck {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==========================================================================
+       PROJECTS LISTING DIRECTORY (ONLY THE 2 PROJECTS)
+       ========================================================================== -->
+  <main class="projects-section">
+    <div class="container">
+      
+      <div class="section-header-row">
+        <div>
+          <h1 class="section-title">Flagship Developments</h1>
+          <div class="section-subtitle">
+            Click on any project to launch its executive pitch presentation deck
+          </div>
+        </div>
+        <div class="section-count">Showing 2 Featured Projects</div>
+      </div>
+
+      <div class="projects-grid">
+        
+        <!-- ====================================================================
+             PROJECT 1: SRIAS TIARA (BACHUPALLY)
+             ==================================================================== -->
+        <article class="project-card" id="cardTiara" onclick="launchProject(event, 'SRIAS Tiara', 'tiara_project/assets/Tiara.html')">
+          <div class="card-media-box">
+            <img src="tiara_project/assets/image.png" alt="SRIAS Tiara, Bachupally, Hyderabad" onerror="this.src='tiara_project/assets/tiara-hero-towers.jpg'">
+            <div class="card-badge-top">
+              <span class="status-dot"></span>
+              <span>Under Construction</span>
+            </div>
+            <div class="card-location-tag">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Bachupally, Hyderabad</span>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-brand-lockup">
+              <h2 class="card-brand-title">SRIAS <span class="accent">Tiara</span></h2>
+              <span class="card-dev-badge">SRIAS &bull; SAS Infra</span>
+            </div>
+            
+            <div class="card-subtitle">
+              Premium 2, 3 &amp; 3.5 BHK Nature-Inspired Residences
+            </div>
+
+            <p class="card-description">
+              A large, under-construction residential apartment project positioned around combining modern apartment living, community amenities and nature-inspired spaces with rapid arterial connectivity to Miyapur, Kukatpally and the Financial District.
+            </p>
+
+            <!-- Specs Matrix -->
+            <div class="specs-matrix">
+              <div class="matrix-cell">
+                <div class="matrix-val">9.5 Acre</div>
+                <div class="matrix-lbl">Land Parcel</div>
+              </div>
+              <div class="matrix-cell">
+                <div class="matrix-val">4 Towers</div>
+                <div class="matrix-lbl">G + 18 Storey</div>
+              </div>
+              <div class="matrix-cell">
+                <div class="matrix-val">60k SFT</div>
+                <div class="matrix-lbl">Clubhouse</div>
+              </div>
+            </div>
+
+            <div class="card-footer">
+              <div class="timeline-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>Handover: <strong>March 2028</strong></span>
+              </div>
+              <a href="tiara_project/assets/Tiara.html" class="btn-launch-deck" onclick="launchProject(event, 'SRIAS Tiara', 'tiara_project/assets/Tiara.html')">
+                <span>View Tiara Pitch</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ====================================================================
+             PROJECT 2: SRIAS iWA (PUPPALAGUDA)
+             ==================================================================== -->
+        <article class="project-card" id="cardIwa" onclick="launchProject(event, 'SRIAS iWA', 'IWA_project/assets/IWA.html')">
+          <div class="card-media-box">
+            <img src="IWA_project/assets/Screenshot_23-10-2026_17302_.jpeg" alt="SRIAS iWA, Puppalaguda, Hyderabad - Nikken Sekkei" onerror="this.src='IWA_project/assets/image.png'">
+            <div class="card-badge-top" style="background: rgba(142, 109, 35, 0.92); border-color: rgba(232, 217, 168, 0.4);">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span>Pre-Launch Privilege</span>
+            </div>
+            <div class="card-location-tag">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Puppalaguda &bull; Financial District Corridor</span>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-brand-lockup">
+              <h2 class="card-brand-title">SRIAS <span class="accent">iWA</span></h2>
+              <span class="card-dev-badge">Nikken Sekkei Architecture</span>
+            </div>
+            
+            <div class="card-subtitle">
+              Ultra-Luxury 3.5, 4 &amp; 4.5 BHK Japanese Minimalist Residences
+            </div>
+
+            <p class="card-description">
+              Designed around Japanese "iWA" principles (Stone/Rock &amp; Harmony) by world-renowned Nikken Sekkei. Located behind Aparna Zenon, minutes from Financial District &amp; Neopolis with 5–8 min access to major tech giants and top international schools.
+            </p>
+
+            <!-- Specs Matrix -->
+            <div class="specs-matrix">
+              <div class="matrix-cell">
+                <div class="matrix-val">7+ Acre</div>
+                <div class="matrix-lbl">Land Parcel</div>
+              </div>
+              <div class="matrix-cell">
+                <div class="matrix-val">6 Towers</div>
+                <div class="matrix-lbl">G + 40 Storey</div>
+              </div>
+              <div class="matrix-cell">
+                <div class="matrix-val">60k SFT</div>
+                <div class="matrix-lbl">Zen Clubhouse</div>
+              </div>
+            </div>
+
+            <div class="card-footer">
+              <div class="timeline-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>Handover: <strong>Dec 2028</strong></span>
+              </div>
+              <a href="IWA_project/assets/IWA.html" class="btn-launch-deck" onclick="launchProject(event, 'SRIAS iWA', 'IWA_project/assets/IWA.html')">
+                <span>View iWA Pitch</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ==========================================================================
+       MASTER FOOTER
+       ========================================================================== -->
+  <footer class="master-footer">
+    <div class="container">
+      <div class="footer-developer-brand">
+        <strong>SRIAS Life Spaces</strong>
+        <span class="footer-divider"></span>
+        <strong>SAS Infra</strong>
+        <span class="footer-divider"></span>
+        <span>Hyderabad, Telangana</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       LUXURY LOADING SCREEN MODAL OVERLAY
+       ========================================================================== -->
+  <div class="loader-overlay" id="loaderOverlay" role="dialog" aria-modal="true" aria-labelledby="loaderTitle">
+    <div class="loader-card">
+      
+      <!-- Animated Spinning Luxury Ring -->
+      <div class="loader-ring-wrapper">
+        <div class="loader-ring-outer"></div>
+        <div class="loader-ring-inner"></div>
+        <div class="loader-icon-center">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+        </div>
+      </div>
+
+      <!-- Badge & Project Name -->
+      <div class="loader-badge">
+        <span>Executive Pitch Presentation</span>
+      </div>
+      <h3 class="loader-project-name" id="loaderTitle">Loading Project Deck...</h3>
+      <div class="loader-message" id="loaderMessage">Initializing presentation assets...</div>
+
+      <!-- Progress Track & Fill -->
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <div class="progress-stats">
+        <span>SRIAS LIFE SPACES</span>
+        <span id="progressPercent">0%</span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       SCRIPTS: SMOOTH CINEMATIC TRANSITIONS
+       ========================================================================== -->
+  <script>
+    // Cinematic Luxury Loading Experience
+    function launchProject(event, projectName, targetUrl) {
+      // Allow user to middle-click or Ctrl+click to open normally in a new tab
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.which === 2) {
+        return;
+      }
+
+      event.preventDefault();
+      event.stopPropagation();
+
+      const overlay = document.getElementById('loaderOverlay');
+      const titleElem = document.getElementById('loaderTitle');
+      const messageElem = document.getElementById('loaderMessage');
+      const progressFill = document.getElementById('progressFill');
+      const progressPercent = document.getElementById('progressPercent');
+
+      titleElem.textContent = projectName;
+      overlay.classList.add('active');
+
+      const steps = [
+        { percent: 25, msg: 'Calibrating architectural renders & master plans...' },
+        { percent: 65, msg: 'Loading 2-slide executive presentation...' },
+        { percent: 90, msg: 'Preparing sample flat virtual walkthrough...' },
+        { percent: 100, msg: 'Launching ' + projectName + '...' }
+      ];
+
+      let currentStep = 0;
+
+      function runNextStep() {
+        if (currentStep < steps.length) {
+          const step = steps[currentStep];
+          progressFill.style.width = step.percent + '%';
+          progressPercent.textContent = step.percent + '%';
+          messageElem.textContent = step.msg;
+          currentStep++;
+          setTimeout(runNextStep, 200);
+        } else {
+          setTimeout(() => {
+            window.location.href = targetUrl;
+          }, 220);
+        }
+      }
+
+      runNextStep();
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" width="320" height="64" fill="none">
+  <!-- Minimalist Japanese Enso / Zen Stone Crest -->
+  <g transform="translate(10, 8)">
+    <circle cx="24" cy="24" r="21" stroke="#2d6b20" stroke-width="2.5" stroke-dasharray="105 18" fill="none" opacity="0.9" />
+    <path d="M18 30 L24 16 L30 30 Z" fill="#2d6b20" />
+    <circle cx="24" cy="24" r="4" fill="#8e6d23" />
+  </g>
+  <!-- Text Brand Lockup -->
+  <g transform="translate(68, 12)">
+    <text x="0" y="14" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="10" font-weight="700" letter-spacing="4.5" fill="#5e735b" text-transform="uppercase">SRIAS LIFE SPACES</text>
+    <text x="0" y="38" font-family="'Cormorant Garamond', Georgia, serif" font-size="28" font-weight="700" letter-spacing="2" fill="#122410">i<tspan fill="#2d6b20">WA</tspan></text>
+    <text x="82" y="36" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="8.5" font-weight="600" letter-spacing="2" fill="#8e6d23">PUPPALAGUDA</text>
+  </g>
+</svg>
