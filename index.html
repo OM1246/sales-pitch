@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SRIAS Life Spaces &amp; SAS Infra | Projects Portfolio</title>
-  <meta name="description" content="Flagship Projects by SRIAS Life Spaces & SAS Infra: SRIAS Tiara (Bachupally) and SRIAS iWA (Puppalaguda).">
+  <title>Executive Real Estate Sales Pitch Portfolio | Hyderabad</title>
+  <meta name="description" content="Flagship Real Estate Developments in Hyderabad & Telangana: SRIAS Tiara (Bachupally), SRIAS iWA (Puppalaguda), Myron's Dynasty (Manneguda), and Kadamba by Leonaara (Shankarpally).">
 
   <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -86,7 +86,7 @@
 
     .container {
       width: 100%;
-      max-width: 1200px;
+      max-width: 1220px;
       margin: 0 auto;
       padding: 0 1.5rem;
     }
@@ -216,7 +216,7 @@
     .projects-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 2.2rem;
+      gap: 2rem;
     }
 
     /* Project Card */
@@ -296,7 +296,7 @@
 
     /* Card Content */
     .card-body {
-      padding: 1.75rem;
+      padding: 1.5rem;
       display: flex;
       flex-direction: column;
       flex: 1;
@@ -306,6 +306,8 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 0.5rem;
+      flex-wrap: wrap;
       margin-bottom: 0.75rem;
     }
 
@@ -407,15 +409,16 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 0.5rem;
-      padding: 0.75rem 1.6rem;
+      gap: 0.4rem;
+      padding: 0.7rem 1.25rem;
       background: var(--green-primary);
       color: #ffffff;
-      font-size: 0.88rem;
+      font-size: 0.84rem;
       font-weight: 700;
       border-radius: var(--radius-full);
       box-shadow: 0 4px 14px rgba(45, 107, 32, 0.25);
       transition: all 0.25s ease;
+      white-space: nowrap;
     }
 
     .project-card:hover .btn-launch-deck {
@@ -593,7 +596,13 @@
     }
 
     /* Responsive */
-    @media (max-width: 950px) {
+    @media (max-width: 1120px) {
+      .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 760px) {
       .projects-grid {
         grid-template-columns: 1fr;
       }
@@ -634,7 +643,7 @@
             Click on any project to launch its executive pitch presentation deck
           </div>
         </div>
-        <div class="section-count">Showing 2 Featured Projects</div>
+        <div class="section-count">Showing 4 Featured Projects</div>
       </div>
 
       <div class="projects-grid">
@@ -757,6 +766,124 @@
           </div>
         </article>
 
+        <!-- ====================================================================
+             PROJECT 3: MYRON'S DYNASTY (MANNEGUDA)
+             ==================================================================== -->
+        <article class="project-card" id="cardDynasty" onclick="launchProject(event, 'Myron\'s Dynasty', 'Myrom_project/assets/Myron_Dynasty.html', 'MYRON HOMES')">
+          <div class="card-media-box">
+            <img src="Myrom_project/assets/dynasty-villas-hero.jpg" alt="Myron's Dynasty, Manneguda, Chevella-Vikarabad Highway" onerror="this.src='Myrom_project/assets/dynasty-cover.jpg'">
+            <div class="card-badge-top">
+              <span class="status-dot"></span>
+              <span>DTCP &amp; TG RERA Approved</span>
+            </div>
+            <div class="card-location-tag">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Manneguda &bull; Chevella–Vikarabad Hwy</span>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-brand-lockup">
+              <h2 class="card-brand-title">Myron's <span class="accent">Dynasty</span></h2>
+              <span class="card-dev-badge">Myron Homes</span>
+            </div>
+
+            <div class="card-subtitle">
+              100+ Acre Open Plots, Weekend Villas &amp; 25,000 SFT Clubhouse
+            </div>
+
+            <p class="card-description">
+              Premium DTCP (T.L.P 111/2024/H) &amp; TG RERA (P02100008645) approved open-plot &amp; weekend villa township along the NH-163 4-lane highway expansion corridor—crafted for weekend retreats, destination weddings &amp; high-growth land investment.
+            </p>
+
+            <!-- Specs Matrix -->
+            <div class="specs-matrix">
+              <div class="matrix-cell">
+                <div class="matrix-val">100+ Acre</div>
+                <div class="matrix-lbl">833 Plots</div>
+              </div>
+              <div class="matrix-cell">
+                <div class="matrix-val">146+ Sq.Yd</div>
+                <div class="matrix-lbl">Plot Sizes</div>
+              </div>
+              <div class="matrix-cell">
+                <div class="matrix-val">₹18k/Sq.Yd</div>
+                <div class="matrix-lbl">Offer Price</div>
+              </div>
+            </div>
+
+            <div class="card-footer">
+              <div class="timeline-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <span>RERA: <strong>P02100008645</strong></span>
+              </div>
+              <a href="Myrom_project/assets/Myron_Dynasty.html" class="btn-launch-deck" onclick="launchProject(event, 'Myron\'s Dynasty', 'Myrom_project/assets/Myron_Dynasty.html', 'MYRON HOMES')">
+                <span>View Dynasty Pitch</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ====================================================================
+             PROJECT 4: KADAMBA BY LEONAARA (SHANKARPALLY)
+             ==================================================================== -->
+        <article class="project-card" id="cardKadamba" onclick="launchProject(event, 'Kadamba by Leonaara', 'kadamba_project/assets/Kadamba.html', 'LEONAARA')">
+          <div class="card-media-box">
+            <img src="kadamba_project/assets/kadamba-anantha-hero.jpg" alt="Kadamba by Leonaara, 800 Sq. Yds. Serviced Villa Estates, Shankarpally" onerror="this.src='kadamba_project/assets/kadamba-bhuvi-hero.jpg'">
+            <div class="card-badge-top" style="background: rgba(16, 36, 20, 0.9); border-color: rgba(232, 217, 168, 0.38);">
+              <span class="status-dot"></span>
+              <span>Serviced Villa Estates</span>
+            </div>
+            <div class="card-location-tag">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Shankarpally &bull; Western Corridor</span>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-brand-lockup">
+              <h2 class="card-brand-title">Kadamba <span class="accent">Estates</span></h2>
+              <span class="card-dev-badge">Leonaara</span>
+            </div>
+
+            <div class="card-subtitle">
+              800+ Sq. Yd. Serviced G &amp; G+1 Villas (2,700 &amp; 5,000 Sq. Ft.)
+            </div>
+
+            <p class="card-description">
+              Inspired by <em>Dolce Far Niente</em> slow living across 22 lush acres with only 81 ultra-low-density courtyard estates, full concierge services (culinary, housekeeping &amp; garden curation), 28+ amenities and a 20,000+ sq. ft. clubhouse.
+            </p>
+
+            <!-- Specs Matrix -->
+            <div class="specs-matrix">
+              <div class="matrix-cell">
+                <div class="matrix-val">22 Acres</div>
+                <div class="matrix-lbl">81 Estates</div>
+              </div>
+              <div class="matrix-cell">
+                <div class="matrix-val">800+ Sq.Yd</div>
+                <div class="matrix-lbl">Each Plot</div>
+              </div>
+              <div class="matrix-cell">
+                <div class="matrix-val">₹2.75 Cr*</div>
+                <div class="matrix-lbl">Starting (50:50)</div>
+              </div>
+            </div>
+
+            <div class="card-footer">
+              <div class="timeline-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <span>Plans: <strong>50:50 &amp; 20:80</strong></span>
+              </div>
+              <a href="kadamba_project/assets/Kadamba.html" class="btn-launch-deck" onclick="launchProject(event, 'Kadamba by Leonaara', 'kadamba_project/assets/Kadamba.html', 'LEONAARA')">
+                <span>View Kadamba Pitch</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
       </div>
 
     </div>
@@ -767,10 +894,14 @@
        ========================================================================== -->
   <footer class="master-footer">
     <div class="container">
-      <div class="footer-developer-brand">
+      <div class="footer-developer-brand" style="flex-wrap: wrap;">
         <strong>SRIAS Life Spaces</strong>
         <span class="footer-divider"></span>
         <strong>SAS Infra</strong>
+        <span class="footer-divider"></span>
+        <strong>Myron Homes</strong>
+        <span class="footer-divider"></span>
+        <strong>Leonaara</strong>
         <span class="footer-divider"></span>
         <span>Hyderabad, Telangana</span>
       </div>
@@ -804,7 +935,7 @@
         <div class="progress-fill" id="progressFill"></div>
       </div>
       <div class="progress-stats">
-        <span>SRIAS LIFE SPACES</span>
+        <span id="loaderBrandLabel">SRIAS LIFE SPACES</span>
         <span id="progressPercent">0%</span>
       </div>
 
@@ -816,7 +947,7 @@
        ========================================================================== -->
   <script>
     // Cinematic Luxury Loading Experience
-    function launchProject(event, projectName, targetUrl) {
+    function launchProject(event, projectName, targetUrl, devBrand) {
       // Allow user to middle-click or Ctrl+click to open normally in a new tab
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.which === 2) {
         return;
@@ -830,16 +961,35 @@
       const messageElem = document.getElementById('loaderMessage');
       const progressFill = document.getElementById('progressFill');
       const progressPercent = document.getElementById('progressPercent');
+      const brandElem = document.getElementById('loaderBrandLabel');
 
       titleElem.textContent = projectName;
+      brandElem.textContent = devBrand || 'SRIAS LIFE SPACES';
       overlay.classList.add('active');
 
-      const steps = [
-        { percent: 25, msg: 'Calibrating architectural renders & master plans...' },
-        { percent: 65, msg: 'Loading 2-slide executive presentation...' },
-        { percent: 90, msg: 'Preparing sample flat virtual walkthrough...' },
-        { percent: 100, msg: 'Launching ' + projectName + '...' }
-      ];
+      let steps;
+      if (devBrand === 'MYRON HOMES') {
+        steps = [
+          { percent: 25, msg: 'Loading weekend villa & 25,000 sq. ft. clubhouse renders...' },
+          { percent: 65, msg: 'Calibrating DTCP master plot floor plan (833 plots)...' },
+          { percent: 90, msg: 'Preparing NH-163 highway & venture tariff pitch...' },
+          { percent: 100, msg: 'Launching ' + projectName + '...' }
+        ];
+      } else if (devBrand === 'LEONAARA') {
+        steps = [
+          { percent: 25, msg: 'Loading Bhuvi (2,700 SFT) & Anantha (5,000 SFT) villa renders...' },
+          { percent: 65, msg: 'Calibrating 22-acre master layout & 6 villa floor plans...' },
+          { percent: 90, msg: 'Preparing concierge lifestyle & 50:50 / 20:80 price sheet...' },
+          { percent: 100, msg: 'Launching ' + projectName + '...' }
+        ];
+      } else {
+        steps = [
+          { percent: 25, msg: 'Calibrating architectural renders & master plans...' },
+          { percent: 65, msg: 'Loading 2-slide executive presentation...' },
+          { percent: 90, msg: 'Preparing sample flat virtual walkthrough...' },
+          { percent: 100, msg: 'Launching ' + projectName + '...' }
+        ];
+      }
 
       let currentStep = 0;
 

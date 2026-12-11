@@ -1,0 +1,2146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kadamba by Leonaara | Executive 3-Slide Sales Pitch Presentation</title>
+  <meta name="description" content="Kadamba by Leonaara — Reshaping Slow Living. 81 Fully Serviced 800+ Sq. Yd. Luxury Villa Estates across 22 Lush Acres in Shankarpally, Hyderabad. Bhuvi (2,700 SFT) & Anantha (5,000 SFT).">
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       EXECUTIVE 3-SLIDE PRESENTATION (OVERVIEW • FLOOR PLANS & PRICING • PITCH)
+       Theme: Luxury White, Deep Botanical Forest Green & Warm Gold
+       ========================================================================== */
+    :root {
+      --bg-white: #ffffff;
+      --bg-surface: #f6faf4;
+      --bg-surface-tint: #edf6eb;
+      --border-light: #d8e8d4;
+      --border-accent: #bddbb7;
+      --border-highlight: #357624;
+
+      --text-dark: #122410;
+      --text-forest: #1b3d16;
+      --text-body: #3c5039;
+      --text-muted: #5e735b;
+
+      --green-primary: #2d6b20;
+      --green-hover: #215217;
+      --green-leaf: #498e31;
+      --gold-accent: #8e6d23;
+      --gold-bg: #fcf9ee;
+      --gold-border: #e8d9a8;
+
+      --shadow-sm: 0 4px 12px rgba(18, 36, 16, 0.04);
+      --shadow-md: 0 8px 24px rgba(18, 36, 16, 0.08);
+      --shadow-lg: 0 18px 44px rgba(18, 36, 16, 0.12);
+
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --radius-full: 9999px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      min-height: 100%;
+      background: var(--bg-white);
+      color: var(--text-dark);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      text-align: center;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a, button {
+      font-family: inherit;
+      text-decoration: none;
+      color: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      transition: all 0.2s ease;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* ==========================================================================
+       PRESENTATION DECK HEADER & CONTROLS
+       ========================================================================== */
+    .deck-header {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1.5px solid var(--border-light);
+      padding: 0.7rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(18, 36, 16, 0.03);
+    }
+
+    .deck-header-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .deck-left-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .back-portfolio-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.38rem 0.85rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--green-primary);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-full);
+    }
+
+    .back-portfolio-btn:hover {
+      background: var(--green-primary);
+      color: #ffffff;
+      border-color: var(--green-primary);
+      transform: translateX(-2px);
+    }
+
+    .logo-divider {
+      width: 1px;
+      height: 26px;
+      background: var(--border-accent);
+    }
+
+    .deck-logos {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+    }
+
+    .logo-kadamba {
+      height: 24px;
+      width: auto;
+      object-fit: contain;
+      border-radius: 4px;
+    }
+
+    .logo-leonaara {
+      height: 34px;
+      width: auto;
+      object-fit: contain;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(18, 36, 16, 0.12);
+    }
+
+    /* Slide Switcher */
+    .deck-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .deck-nav-pills {
+      display: inline-flex;
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-full);
+      padding: 0.2rem;
+      gap: 0.2rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .nav-tab-btn {
+      padding: 0.4rem 0.95rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-forest);
+      border-radius: var(--radius-full);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .nav-tab-btn:hover {
+      color: var(--green-primary);
+    }
+
+    .nav-tab-btn.active {
+      background: var(--green-primary);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(45, 107, 32, 0.25);
+    }
+
+    .nav-arrow-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      color: var(--text-forest);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    .nav-arrow-btn:hover:not(:disabled) {
+      background: var(--green-primary);
+      color: #ffffff;
+      border-color: var(--green-primary);
+    }
+
+    .nav-arrow-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    /* ==========================================================================
+       SLIDE STAGE & SHARED TYPOGRAPHY
+       ========================================================================== */
+    .deck-stage {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .pitch-slide {
+      display: none;
+      width: 100%;
+      padding: 1.65rem 0 2.25rem;
+      animation: fadeIn 0.3s ease-in-out;
+    }
+
+    .pitch-slide.active-slide {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .slide-badge-compact {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.3rem 0.9rem;
+      background: var(--bg-surface-tint);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-full);
+      font-size: 0.73rem;
+      font-weight: 800;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--green-primary);
+      margin-bottom: 0.85rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .slide-badge-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--green-leaf);
+    }
+
+    .slide-h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 3.5vw, 2.85rem);
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--text-dark);
+      letter-spacing: -0.015em;
+      margin-bottom: 0.65rem;
+    }
+
+    .slide-h1 span.green {
+      color: var(--green-primary);
+      font-style: italic;
+    }
+
+    .slide-h1 span.gold {
+      color: var(--gold-accent);
+      font-style: italic;
+    }
+
+    .slide-lead-p {
+      font-size: 0.98rem;
+      line-height: 1.6;
+      color: var(--text-body);
+      max-width: 920px;
+      margin: 0 auto 1.25rem;
+    }
+
+    /* ==========================================================================
+       SLIDE 1: HERO SHOWCASE, SERVICED PILLS, SPECS & 4 ACTION CARDS
+       ========================================================================== */
+    .slide1-image-box {
+      max-width: 1080px;
+      margin: 0 auto 1.25rem;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1.5px solid var(--border-light);
+      box-shadow: var(--shadow-md);
+      background: #102114;
+      position: relative;
+    }
+
+    .slide1-image-box img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+      display: block;
+      transition: opacity 0.25s ease;
+    }
+
+    .image-tag-overlay {
+      position: absolute;
+      top: 0.9rem;
+      left: 0.9rem;
+      background: rgba(16, 33, 20, 0.88);
+      backdrop-filter: blur(8px);
+      color: #ffffff;
+      padding: 0.38rem 0.9rem;
+      border-radius: var(--radius-full);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+
+    .image-price-overlay {
+      position: absolute;
+      top: 0.9rem;
+      right: 0.9rem;
+      background: rgba(142, 109, 35, 0.94);
+      backdrop-filter: blur(8px);
+      color: #ffffff;
+      padding: 0.38rem 0.95rem;
+      border-radius: var(--radius-full);
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      border: 1px solid rgba(252, 249, 238, 0.45);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+    }
+
+    .hero-gallery-switcher {
+      position: absolute;
+      bottom: 0.85rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: inline-flex;
+      gap: 0.35rem;
+      background: rgba(16, 33, 20, 0.84);
+      backdrop-filter: blur(8px);
+      padding: 0.28rem;
+      border-radius: var(--radius-full);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .gallery-pill {
+      padding: 0.28rem 0.78rem;
+      border-radius: var(--radius-full);
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.86);
+      white-space: nowrap;
+    }
+
+    .gallery-pill:hover {
+      color: #ffffff;
+    }
+
+    .gallery-pill.active {
+      background: #ffffff;
+      color: var(--text-dark);
+    }
+
+    .hero-intro-card {
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 1.4rem 1.65rem 1.2rem;
+      margin: 0 auto 1.25rem;
+      max-width: 1080px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .approval-chips-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-top: 0.9rem;
+    }
+
+    .approval-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.32rem 0.8rem;
+      background: #ffffff;
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-full);
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-forest);
+    }
+
+    .approval-chip.gold {
+      background: var(--gold-bg);
+      border-color: var(--gold-border);
+      color: #6a4f12;
+    }
+
+    /* 6-Spec Executive Strip */
+    .specs-strip-compact {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 0.7rem;
+      max-width: 1080px;
+      margin: 0 auto 1.35rem;
+    }
+
+    .spec-box-compact {
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 0.85rem 0.45rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.2s ease;
+    }
+
+    .spec-box-compact:hover {
+      border-color: var(--border-highlight);
+      background: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    .spec-box-compact.highlight-gold {
+      background: var(--gold-bg);
+      border-color: var(--gold-border);
+    }
+
+    .spec-num {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      line-height: 1.1;
+      margin-bottom: 0.2rem;
+    }
+
+    .spec-box-compact.highlight-gold .spec-num {
+      color: var(--gold-accent);
+    }
+
+    .spec-text {
+      font-size: 0.69rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    /* 4 Link & Action Cards */
+    .links-panel-compact {
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      padding: 1.4rem;
+      max-width: 1080px;
+      margin: 0 auto 1.25rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .links-panel-title {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 0.2rem;
+    }
+
+    .links-panel-subtitle {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 1.15rem;
+    }
+
+    .links-grid-compact {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.95rem;
+    }
+
+    .link-card-mini {
+      background: var(--bg-white);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.2s ease;
+    }
+
+    .link-card-mini:hover {
+      border-color: var(--border-highlight);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .link-tag-mini {
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--green-primary);
+      background: var(--bg-surface-tint);
+      border: 1px solid var(--border-accent);
+      padding: 0.15rem 0.6rem;
+      border-radius: var(--radius-full);
+      margin-bottom: 0.45rem;
+    }
+
+    .link-title-mini {
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 0.25rem;
+    }
+
+    .link-desc-mini {
+      font-size: 0.81rem;
+      color: var(--text-body);
+      margin-bottom: 0.65rem;
+      line-height: 1.45;
+    }
+
+    .link-slot-mini {
+      width: 100%;
+      background: var(--bg-surface);
+      border: 1.5px dashed var(--green-leaf);
+      border-radius: var(--radius-sm);
+      padding: 0.45rem 0.7rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.74rem;
+      color: var(--text-forest);
+      word-break: break-all;
+      margin-bottom: 0.8rem;
+    }
+
+    .card-btn-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      width: 100%;
+      margin-top: auto;
+    }
+
+    .btn-action-mini {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.38rem;
+      padding: 0.58rem 1.15rem;
+      background: var(--green-primary);
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      border-radius: var(--radius-full);
+    }
+
+    .btn-action-mini:hover {
+      background: var(--green-hover);
+    }
+
+    .btn-action-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+      padding: 0.54rem 0.95rem;
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-accent);
+      color: var(--text-forest);
+      font-size: 0.78rem;
+      font-weight: 700;
+      border-radius: var(--radius-full);
+    }
+
+    .btn-action-outline:hover {
+      background: var(--bg-surface-tint);
+      border-color: var(--green-primary);
+    }
+
+    .link-card-mini.offer-mini {
+      background: var(--gold-bg);
+      border-color: var(--gold-border);
+    }
+
+    .link-card-mini.offer-mini .link-tag-mini {
+      color: var(--gold-accent);
+      background: #ffffff;
+      border-color: var(--gold-border);
+    }
+
+    .link-card-mini.offer-mini .link-slot-mini {
+      background: #ffffff;
+      border-color: var(--gold-accent);
+      color: #5d4610;
+    }
+
+    .link-card-mini.offer-mini .btn-action-mini {
+      background: var(--gold-accent);
+    }
+
+    .link-card-mini.offer-mini .btn-action-mini:hover {
+      background: #735719;
+    }
+
+    /* ==========================================================================
+       SLIDE 2: INTERACTIVE MASTER LAYOUT, 6 VILLA FLOOR PLANS & PRICE SHEET
+       ========================================================================== */
+    .floorplan-grid {
+      display: grid;
+      grid-template-columns: 1.48fr 1fr;
+      gap: 1.25rem;
+      max-width: 1140px;
+      margin: 0 auto 1.25rem;
+      align-items: start;
+      text-align: left;
+    }
+
+    .floorplan-viewer-card {
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .floorplan-toolbar {
+      padding: 0.7rem 0.95rem;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .fp-title-group {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 800;
+      font-size: 0.83rem;
+      color: var(--text-dark);
+    }
+
+    .fp-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .fp-ctrl-btn {
+      padding: 0.32rem 0.68rem;
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-accent);
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: var(--text-forest);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .fp-ctrl-btn:hover {
+      background: var(--green-primary);
+      color: #ffffff;
+      border-color: var(--green-primary);
+    }
+
+    .fp-ctrl-btn.primary {
+      background: var(--green-primary);
+      color: #ffffff;
+      border-color: var(--green-primary);
+    }
+
+    .fp-ctrl-btn.primary:hover {
+      background: var(--green-hover);
+    }
+
+    /* 7-Plan Switcher Strip */
+    .fp-tabs-strip {
+      padding: 0.55rem 0.85rem;
+      background: var(--bg-surface-tint);
+      border-bottom: 1px solid var(--border-light);
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    .fp-tab-pill {
+      padding: 0.3rem 0.68rem;
+      border-radius: var(--radius-full);
+      font-size: 0.72rem;
+      font-weight: 700;
+      background: #ffffff;
+      border: 1px solid var(--border-accent);
+      color: var(--text-forest);
+    }
+
+    .fp-tab-pill:hover {
+      border-color: var(--green-primary);
+      color: var(--green-primary);
+    }
+
+    .fp-tab-pill.active {
+      background: var(--green-primary);
+      color: #ffffff;
+      border-color: var(--green-primary);
+      box-shadow: 0 2px 6px rgba(45, 107, 32, 0.22);
+    }
+
+    .floorplan-canvas {
+      position: relative;
+      width: 100%;
+      height: 520px;
+      overflow: auto;
+      background: #e9ece4;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 0.75rem;
+      cursor: grab;
+    }
+
+    .floorplan-canvas:active {
+      cursor: grabbing;
+    }
+
+    .floorplan-canvas img {
+      width: 100%;
+      max-width: none;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 6px 20px rgba(18, 36, 16, 0.12);
+      transition: width 0.2s ease;
+      transform-origin: top center;
+      user-select: none;
+    }
+
+    .floorplan-caption-bar {
+      padding: 0.68rem 1rem;
+      background: #ffffff;
+      border-top: 1px solid var(--border-light);
+      font-size: 0.76rem;
+      line-height: 1.45;
+      color: var(--text-body);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .floorplan-side-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 0.95rem;
+    }
+
+    .side-panel-card {
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.1rem 1.1rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .side-panel-card.gold-panel {
+      background: var(--gold-bg);
+      border-color: var(--gold-border);
+    }
+
+    .panel-kicker {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--green-primary);
+      background: var(--bg-surface-tint);
+      border: 1px solid var(--border-accent);
+      padding: 0.15rem 0.6rem;
+      border-radius: var(--radius-full);
+      margin-bottom: 0.45rem;
+    }
+
+    .gold-panel .panel-kicker {
+      color: var(--gold-accent);
+      background: #ffffff;
+      border-color: var(--gold-border);
+    }
+
+    .panel-h3 {
+      font-family: var(--font-serif);
+      font-size: 1.38rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 0.6rem;
+      line-height: 1.2;
+    }
+
+    /* Pricing Matrix Table */
+    .tariff-matrix {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      background: #ffffff;
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      font-size: 0.78rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .tariff-matrix th {
+      background: #0d3538;
+      color: #ffffff;
+      padding: 0.52rem 0.5rem;
+      font-weight: 700;
+      text-align: center;
+      font-size: 0.72rem;
+      line-height: 1.25;
+    }
+
+    .tariff-matrix th:first-child {
+      text-align: left;
+      padding-left: 0.7rem;
+    }
+
+    .tariff-matrix td {
+      padding: 0.55rem 0.5rem;
+      border-top: 1px solid var(--gold-border);
+      text-align: center;
+      color: var(--text-dark);
+      font-weight: 700;
+    }
+
+    .tariff-matrix td:first-child {
+      text-align: left;
+      padding-left: 0.7rem;
+    }
+
+    .villa-tier-name {
+      font-weight: 800;
+      color: var(--text-dark);
+      display: block;
+      font-size: 0.82rem;
+    }
+
+    .villa-tier-sub {
+      font-size: 0.69rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .price-highlight {
+      color: var(--green-primary);
+      font-weight: 800;
+      font-size: 0.85rem;
+    }
+
+    .stat-table {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 0.38rem;
+    }
+
+    .stat-row {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 0.45rem 0.7rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.78rem;
+    }
+
+    .gold-panel .stat-row {
+      border-color: var(--gold-border);
+    }
+
+    .stat-row .lbl {
+      color: var(--text-body);
+      font-weight: 600;
+    }
+
+    .stat-row .val {
+      color: var(--text-dark);
+      font-weight: 800;
+      text-align: right;
+    }
+
+    .terms-note {
+      margin-top: 0.55rem;
+      font-size: 0.71rem;
+      color: #5d4610;
+      line-height: 1.42;
+      background: #ffffff;
+      border: 1px solid var(--gold-border);
+      padding: 0.5rem 0.65rem;
+      border-radius: var(--radius-sm);
+    }
+
+    /* ==========================================================================
+       SLIDE 3: CONCIERGE SERVICES, 28+ AMENITIES & SHANKARPALLY LOCATION
+       ========================================================================== */
+    .slide-3-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.15rem;
+      max-width: 1140px;
+      margin: 0 auto 1.35rem;
+      text-align: left;
+    }
+
+    .column-box {
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.05rem;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      transition: all 0.2s ease;
+    }
+
+    .column-box:hover {
+      border-color: var(--border-highlight);
+      background: #ffffff;
+    }
+
+    .column-tag {
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--green-primary);
+      background: var(--bg-surface-tint);
+      border: 1px solid var(--border-accent);
+      padding: 0.15rem 0.6rem;
+      border-radius: var(--radius-full);
+      margin-bottom: 0.55rem;
+    }
+
+    .column-title {
+      font-family: var(--font-serif);
+      font-size: 1.42rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 0.75rem;
+      line-height: 1.2;
+    }
+
+    .why-compact-list {
+      list-style: none;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .why-compact-list li {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 0.55rem 0.72rem;
+      font-size: 0.77rem;
+      line-height: 1.42;
+      color: var(--text-body);
+    }
+
+    .why-compact-list li strong {
+      color: var(--text-dark);
+      display: block;
+      font-size: 0.81rem;
+      margin-bottom: 0.12rem;
+    }
+
+    .why-compact-list li strong span.num {
+      color: var(--green-primary);
+      font-weight: 800;
+    }
+
+    /* 7 Zones Amenities List */
+    .zone-card-list {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 0.42rem;
+    }
+
+    .zone-item {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 0.48rem 0.68rem;
+      font-size: 0.75rem;
+      line-height: 1.38;
+      color: var(--text-body);
+    }
+
+    .zone-item strong {
+      color: var(--green-primary);
+      font-size: 0.79rem;
+      display: block;
+      margin-bottom: 0.1rem;
+    }
+
+    .route-ribbon {
+      width: 100%;
+      background: var(--gold-bg);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-sm);
+      padding: 0.5rem 0.68rem;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #5d4610;
+      margin-bottom: 0.55rem;
+      line-height: 1.35;
+    }
+
+    /* Developer Strip: Leonaara */
+    .developer-compact-strip {
+      background: #142618;
+      color: #e9f0e6;
+      border: 1.5px solid #25422b;
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1.4rem;
+      max-width: 1140px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.35rem;
+      text-align: left;
+      flex-wrap: wrap;
+    }
+
+    .dev-left-group {
+      display: flex;
+      align-items: center;
+      gap: 1.15rem;
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .dev-logo-mini {
+      height: 50px;
+      width: auto;
+      object-fit: contain;
+      flex-shrink: 0;
+      border-radius: 6px;
+    }
+
+    .dev-content-mini {
+      font-size: 0.82rem;
+      color: #d6e3d2;
+      line-height: 1.52;
+    }
+
+    .dev-content-mini strong {
+      color: #f4c87a;
+    }
+
+    .dev-metrics-pills {
+      display: grid;
+      grid-template-columns: repeat(4, auto);
+      gap: 0.55rem;
+    }
+
+    .dev-metric-box {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(244, 200, 122, 0.28);
+      border-radius: var(--radius-sm);
+      padding: 0.45rem 0.7rem;
+      text-align: center;
+    }
+
+    .dev-metric-box .m-val {
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: #f4c87a;
+      line-height: 1.1;
+    }
+
+    .dev-metric-box .m-lbl {
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #c8d8c4;
+      margin-top: 0.12rem;
+    }
+
+    /* Slide Switcher Footer Trigger */
+    .slide-footer-nav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-top: 1.15rem;
+    }
+
+    .btn-slide-next {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1.55rem;
+      background: var(--green-primary);
+      color: #ffffff;
+      font-size: 0.85rem;
+      font-weight: 700;
+      border-radius: var(--radius-full);
+      box-shadow: 0 4px 14px rgba(45, 107, 32, 0.25);
+    }
+
+    .btn-slide-next:hover {
+      background: var(--green-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-slide-prev {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1.45rem;
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-accent);
+      color: var(--text-forest);
+      font-size: 0.85rem;
+      font-weight: 700;
+      border-radius: var(--radius-full);
+    }
+
+    .btn-slide-prev:hover {
+      background: #ffffff;
+      border-color: var(--green-primary);
+    }
+
+    /* Bottom Status Bar */
+    .deck-bottom-bar {
+      background: var(--bg-white);
+      border-top: 1px solid var(--border-light);
+      padding: 0.65rem 0;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       MEDIA MODALS (HD FLOOR PLAN, LOCATION MAP, BROCHURE & PRICE SHEET)
+       ========================================================================== */
+    .media-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(18, 36, 16, 0.88);
+      backdrop-filter: blur(8px);
+      align-items: center;
+      justify-content: center;
+      padding: 1.1rem;
+    }
+
+    .media-modal.open {
+      display: flex;
+    }
+
+    .media-modal-card {
+      background: var(--bg-white);
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 980px;
+      overflow: hidden;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+      display: flex;
+      flex-direction: column;
+      max-height: 92vh;
+      border: 1px solid var(--border-light);
+    }
+
+    .media-modal-header {
+      padding: 0.85rem 1.35rem;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .media-modal-title {
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      text-align: left;
+    }
+
+    .media-modal-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      font-size: 1.4rem;
+      line-height: 1;
+      color: var(--text-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .media-modal-close:hover {
+      background: var(--green-primary);
+      color: #ffffff;
+      border-color: var(--green-primary);
+    }
+
+    .media-modal-body {
+      padding: 0.75rem;
+      background: #0d1a0b;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      overflow-y: auto;
+    }
+
+    .media-modal-footer {
+      padding: 0.75rem 1.35rem;
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 980px) {
+      .specs-strip-compact {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .floorplan-grid {
+        grid-template-columns: 1fr;
+      }
+      .slide-3-row {
+        grid-template-columns: 1fr;
+      }
+      .links-grid-compact {
+        grid-template-columns: 1fr;
+      }
+      .dev-metrics-pills {
+        grid-template-columns: repeat(2, 1fr);
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .specs-strip-compact {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .deck-header-content {
+        justify-content: center;
+      }
+      .slide1-image-box img {
+        height: 240px;
+      }
+      .floorplan-canvas {
+        height: 400px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==========================================================================
+       PRESENTATION DECK HEADER & CONTROLS
+       ========================================================================== -->
+  <header class="deck-header">
+    <div class="container">
+      <div class="deck-header-content">
+
+        <!-- Left: Back to Portfolio & Brand Logos -->
+        <div class="deck-left-brand">
+          <a href="../../index.html" class="back-portfolio-btn" title="Return to Projects Portfolio">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            <span>All Projects</span>
+          </a>
+          <div class="logo-divider"></div>
+          <div class="deck-logos">
+            <img src="kadamba-wordmark.png" alt="Kadamba" class="logo-kadamba">
+            <div class="logo-divider"></div>
+            <img src="leonaara-logo-badge.png" alt="Leonaara" class="logo-leonaara">
+          </div>
+        </div>
+
+        <!-- 3-Slide Tabs with Prev / Next Arrow Controls -->
+        <nav class="deck-nav" aria-label="Slide Deck Navigation">
+          <button type="button" class="nav-arrow-btn" id="btnPrevTop" aria-label="Previous Slide" disabled>&larr;</button>
+
+          <div class="deck-nav-pills">
+            <button type="button" class="nav-tab-btn active" id="tabBtn1" onclick="switchSlide(1)">
+              <span>01</span> &bull; <span>Overview &amp; Links</span>
+            </button>
+            <button type="button" class="nav-tab-btn" id="tabBtn2" onclick="switchSlide(2)">
+              <span>02</span> &bull; <span>Floor Plans &amp; Pricing</span>
+            </button>
+            <button type="button" class="nav-tab-btn" id="tabBtn3" onclick="switchSlide(3)">
+              <span>03</span> &bull; <span>Serviced Living &amp; Location</span>
+            </button>
+          </div>
+
+          <button type="button" class="nav-arrow-btn" id="btnNextTop" aria-label="Next Slide">&rarr;</button>
+        </nav>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       SLIDE STAGE (3 EXECUTIVE SLIDES)
+       ========================================================================== -->
+  <main class="deck-stage">
+
+    <!-- ========================================================================
+         SLIDE 1: OVERVIEW, SERVICED SANCTUARY, SPECS & DIRECT ACTION LINKS
+         ======================================================================== -->
+    <section class="pitch-slide active-slide" id="slide1View" aria-label="Slide 1: Project Overview & Links">
+      <div class="container">
+
+        <div class="slide-badge-compact">
+          <span class="slide-badge-dot"></span>
+          <span>Slide 01 of 03 &bull; Project Overview, Villa Elevations &amp; Direct Links</span>
+        </div>
+
+        <!-- Hero Visual Showcase with Instant Switcher -->
+        <div class="slide1-image-box">
+          <img id="heroShowcaseImg" src="kadamba-anantha-hero.jpg" alt="Kadamba by Leonaara — Anantha 5,000 Sq. Ft. & Bhuvi 2,700 Sq. Ft. Luxury Villa Estates in Shankarpally">
+          <div class="image-tag-overlay">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>LEONAARA &bull; 22 Lush Acres &bull; 81 Exclusive 800+ Sq. Yd. Estates</span>
+          </div>
+          <div class="image-price-overlay">
+            Estates Starting at ₹2.75 Cr*
+          </div>
+          <div class="hero-gallery-switcher" role="tablist" aria-label="Project Renders">
+            <button type="button" class="gallery-pill active" onclick="setHeroImage(this, 'kadamba-anantha-hero.jpg')">Anantha (5,000 SFT Villa)</button>
+            <button type="button" class="gallery-pill" onclick="setHeroImage(this, 'kadamba-bhuvi-hero.jpg')">Bhuvi (2,700 SFT Villa)</button>
+            <button type="button" class="gallery-pill" onclick="setHeroImage(this, 'kadamba-master-layout-hd.jpg')">22-Acre Master Layout</button>
+            <button type="button" class="gallery-pill" onclick="setHeroImage(this, 'kadamba-cover.jpg')">Brochure Cover</button>
+          </div>
+        </div>
+
+        <!-- Project Headline & Executive Narrative -->
+        <div class="hero-intro-card">
+          <h1 class="slide-h1">
+            Kadamba: <span class="green">800 Sq. Yds. Serviced Villa Estates @ Shankarpally</span>
+          </h1>
+          <p class="slide-lead-p" style="margin-bottom: 0;">
+            Inspired by <em>Dolce Far Niente</em>—the art of unhurried living—<strong>Kadamba by Leonaara</strong> is an ultra-low-density sanctuary spread across <strong>22 lush acres</strong> in <strong>Shankarpally</strong>, featuring only <strong>81 private estates (800+ sq. yds. each)</strong>. Choose between <strong>Bhuvi (2,700 sq. ft. Ground Villas)</strong> and <strong>Anantha (5,000 sq. ft. G+1 Villas)</strong>, paired with a <strong>fully serviced concierge lifestyle</strong> (culinary care, housekeeping &amp; garden curation), <strong>28+ amenities</strong>, and an expansive <strong>20,000+ sq. ft. K-Life clubhouse</strong>.
+          </p>
+
+          <div class="approval-chips-row">
+            <span class="approval-chip">🌿 Ultra Low-Density (~3.7 Estates / Acre)</span>
+            <span class="approval-chip gold">🍽️ Fully Serviced: Culinary, Housekeeping &amp; Garden Care</span>
+            <span class="approval-chip">🏛️ Central Open-to-Sky Courtyard Theatre &amp; Koi Pond</span>
+            <span class="approval-chip">💳 Flexible 50:50 &amp; 20:80 Payment Plans</span>
+          </div>
+        </div>
+
+        <!-- 6-Spec Executive Matrix -->
+        <div class="specs-strip-compact">
+          <div class="spec-box-compact">
+            <div class="spec-num">22 Acres</div>
+            <div class="spec-text">Lush Sanctuary</div>
+          </div>
+          <div class="spec-box-compact">
+            <div class="spec-num">81 Estates</div>
+            <div class="spec-text">Total Villas</div>
+          </div>
+          <div class="spec-box-compact">
+            <div class="spec-num">800+ Sq.Yds</div>
+            <div class="spec-text">Each Plot Size</div>
+          </div>
+          <div class="spec-box-compact">
+            <div class="spec-num">2,700 &amp; 5,000</div>
+            <div class="spec-text">Bhuvi &amp; Anantha SFT</div>
+          </div>
+          <div class="spec-box-compact">
+            <div class="spec-num">20,000+ SFT</div>
+            <div class="spec-text">K-Life Clubhouse</div>
+          </div>
+          <div class="spec-box-compact highlight-gold">
+            <div class="spec-num">₹2.75 Cr*</div>
+            <div class="spec-text">Starting (50:50)</div>
+          </div>
+        </div>
+
+        <!-- 4 DEDICATED LINKS & ACTION SLOTS -->
+        <div class="links-panel-compact">
+          <h2 class="links-panel-title">Project Links, Interactive Floor Plans &amp; Documents</h2>
+          <p class="links-panel-subtitle">
+            Direct access to official Google Maps location, all 7 master &amp; villa floor plans, 13-page architectural brochure and official price sheet.
+          </p>
+
+          <div class="links-grid-compact">
+
+            <!-- 1. Google Map & Corridor Map Link -->
+            <div class="link-card-mini">
+              <span class="link-tag-mini">Location &amp; Connectivity</span>
+              <h3 class="link-title-mini">Google Map &amp; Corridor Route</h3>
+              <p class="link-desc-mini">
+                Shankarpally–Chevella Corridor (off Existing 150 Ft. Road near Kammeta X Roads, Wild Waters, Mokila &amp; Neopolis ORR Exits).
+              </p>
+              <div class="link-slot-mini">
+                https://maps.app.goo.gl/mXdBHEZjEoR8V7b66
+              </div>
+              <div class="card-btn-row">
+                <a href="https://maps.app.goo.gl/mXdBHEZjEoR8V7b66?g_st=aw" target="_blank" rel="noopener noreferrer" class="btn-action-mini">
+                  <span>Open Google Maps</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+                </a>
+                <button type="button" class="btn-action-outline" onclick="openRouteModal()">
+                  <span>Corridor Map &amp; QR</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- 2. Master Layout & All 6 Villa Floor Plans -->
+            <div class="link-card-mini">
+              <span class="link-tag-mini">7 Interactive Plans</span>
+              <h3 class="link-title-mini">Master Layout &amp; Villa Floor Plans</h3>
+              <p class="link-desc-mini">
+                Inspect the 22-acre master estate plan (Plots 1–81) plus East &amp; West floor plans for Bhuvi (2,700 SFT) &amp; Anantha (5,000 SFT).
+              </p>
+              <div class="link-slot-mini" style="color: var(--green-primary); font-weight: 700;">
+                Estates 1–20: Anantha (5,000 SFT) &bull; Estates 21–81: Bhuvi (2,700 SFT)
+              </div>
+              <div class="card-btn-row">
+                <button type="button" class="btn-action-mini" onclick="switchSlide(2)">
+                  <span>Explore All 7 Floor Plans</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- 3. Official Brochure Link -->
+            <div class="link-card-mini" style="cursor: pointer;" onclick="openBrochureModal()">
+              <span class="link-tag-mini">Project Document</span>
+              <h3 class="link-title-mini">Official 13-Page Brochure</h3>
+              <p class="link-desc-mini">
+                Complete Kadamba by Leonaara presentation covering Dolce Far Niente philosophy, concierge services, 28+ amenities &amp; villas.
+              </p>
+              <div class="link-slot-mini" style="color: var(--green-primary); font-weight: 700;">
+                Kadamba Official Brochure &bull; Architectural &amp; Lifestyle PDF
+              </div>
+              <div class="card-btn-row">
+                <button type="button" class="btn-action-mini">
+                  <span>View &amp; Download Brochure</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- 4. Official Price Sheet & Payment Plans -->
+            <div class="link-card-mini offer-mini" style="cursor: pointer;" onclick="openOfferModal()">
+              <span class="link-tag-mini">Official Price Sheet</span>
+              <h3 class="link-title-mini">50:50 &amp; 20:80 Payment Plans</h3>
+              <p class="link-desc-mini">
+                Bhuvi (2,700 SFT): ₹2.75 Cr (50:50) | ₹3.05 Cr (20:80) &bull; Anantha (5,000 SFT): ₹3.55 Cr (50:50) | ₹3.85 Cr (20:80).
+              </p>
+              <div class="link-slot-mini" style="font-weight: 700;">
+                Kadamba Price Sheet.pdf &bull; Amenities, PLC &amp; Payment Terms
+              </div>
+              <div class="card-btn-row">
+                <button type="button" class="btn-action-mini">
+                  <span>View Official Price Sheet</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Next Slide Action -->
+        <div class="slide-footer-nav">
+          <button type="button" class="btn-slide-next" onclick="switchSlide(2)">
+            <span>Next: Slide 02 (Master Layout, Villa Floor Plans &amp; Price Sheet)</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         SLIDE 2: INTERACTIVE MASTER LAYOUT, ALL 6 VILLA FLOOR PLANS & PRICING
+         ======================================================================== -->
+    <section class="pitch-slide" id="slide2View" aria-label="Slide 2: Master Layout, Villa Floor Plans & Pricing">
+      <div class="container">
+
+        <div class="slide-badge-compact">
+          <span class="slide-badge-dot"></span>
+          <span>Slide 02 of 03 &bull; Master Estate Layout, Villa Floor Plans &amp; Price Sheet</span>
+        </div>
+
+        <h2 class="slide-h1">
+          Interactive <span class="green">Master &amp; Villa Floor Plans</span> + <span class="gold">Price Sheet</span>
+        </h2>
+        <p class="slide-lead-p">
+          Switch seamlessly between the <strong>22-acre Master Estate Layout (Plots 1–81)</strong>, <strong>Bhuvi (2,700 Sq. Ft. G Villa)</strong> East &amp; West layouts, and <strong>Anantha (5,000 Sq. Ft. G+1 Villa)</strong> Ground &amp; 1st Floor layouts.
+        </p>
+
+        <div class="floorplan-grid">
+
+          <!-- Left: Interactive 7-Plan Zoomable Viewer -->
+          <div class="floorplan-viewer-card">
+            <div class="floorplan-toolbar">
+              <div class="fp-title-group">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                <span id="activePlanTitle">22-Acre Master Layout (81 Estates &amp; 7 Amenity Zones)</span>
+              </div>
+              <div class="fp-controls">
+                <button type="button" class="fp-ctrl-btn" onclick="zoomFloorPlan(-25)" title="Zoom Out">&minus;</button>
+                <button type="button" class="fp-ctrl-btn" id="zoomLevelLabel" onclick="resetFloorPlanZoom()" title="Reset Zoom">100%</button>
+                <button type="button" class="fp-ctrl-btn" onclick="zoomFloorPlan(35)" title="Zoom In">+</button>
+                <button type="button" class="fp-ctrl-btn primary" onclick="openFloorPlanModal()">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                  <span>Fullscreen HD</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- 7 Floor Plan Selector Pills -->
+            <div class="fp-tabs-strip" role="tablist" aria-label="Floor Plan Selector">
+              <button type="button" class="fp-tab-pill active" onclick="selectFloorPlan(this, 'kadamba-master-layout-hd.jpg', '22-Acre Master Layout (81 Estates & 7 Amenity Zones)', 'Estates 1–20: Anantha (5,000 SFT) • Estates 21–81: Bhuvi (2,700 SFT) • 800 to 1,402 Sq.Yds. Plots • 40\' & 30\' Wide Roads')">Master Layout (81 Estates)</button>
+              <button type="button" class="fp-tab-pill" onclick="selectFloorPlan(this, 'fp-bhuvi-east-gf.jpg', 'Bhuvi (2,700 Sq. Ft.) • East Facing Ground Floor', '800 Sq.Yds. Estate • Master Suite (19\'6&quot;x15\'), Guest Suite, Central Open-to-Sky Courtyard Theatre, Koi Pond, Lift/Reading Zone & 24\'7&quot;x61\'6&quot; Party Lawn')">Bhuvi 2700 • East GF</button>
+              <button type="button" class="fp-tab-pill" onclick="selectFloorPlan(this, 'fp-bhuvi-west-gf.jpg', 'Bhuvi (2,700 Sq. Ft.) • West Facing Ground Floor', '800 Sq.Yds. Estate • Master Suite (19\'6&quot;x15\'), Guest Suite, Central Courtyard Theatre (15\' Radius), Koi Pond, Dry + Wet Kitchen & 24\'6&quot;x57\'10&quot; Party Lawn')">Bhuvi 2700 • West GF</button>
+              <button type="button" class="fp-tab-pill" onclick="selectFloorPlan(this, 'fp-anantha-east-gf.jpg', 'Anantha (5,000 Sq. Ft.) • East Facing Ground Floor', '800 Sq.Yds. Estate • Master Suite-1 (20\'4&quot;x15\'), Guest Suite, Pooja Room, Central Courtyard Theatre, Koi Pond, Lift & 22\'9&quot;x61\'6&quot; Party Lawn')">Anantha 5000 • East GF</button>
+              <button type="button" class="fp-tab-pill" onclick="selectFloorPlan(this, 'fp-anantha-east-1f.jpg', 'Anantha (5,000 Sq. Ft.) • East Facing 1st Floor', '1st Floor • Master Suite-2 (20\'4&quot;x15\'), Kids Suite (13\'4&quot;x20\'7&quot;), Family Lounge (16\'10&quot;x21\'7&quot;), Open Terrace (17\'7&quot;x15\'9&quot;) & Balcony')">Anantha 5000 • East 1F</button>
+              <button type="button" class="fp-tab-pill" onclick="selectFloorPlan(this, 'fp-anantha-west-gf.jpg', 'Anantha (5,000 Sq. Ft.) • West Facing Ground Floor', '800 Sq.Yds. Estate • Master Suite-1 (19\'6&quot;x15\'), Guest Suite, Pooja Room, Central Courtyard Theatre, Koi Pond, Lift & 24\'6&quot;x60\'6&quot; Party Lawn')">Anantha 5000 • West GF</button>
+              <button type="button" class="fp-tab-pill" onclick="selectFloorPlan(this, 'fp-anantha-west-1f.jpg', 'Anantha (5,000 Sq. Ft.) • West Facing 1st Floor', '1st Floor • Master Suite-2 (19\'6&quot;x15\'), Kids Suite (21\'1&quot;x13\'6&quot;), Family Lounge (15\'x21\'), Open Terrace (15\'9&quot;x14\'1&quot;) & Courtyard View')">Anantha 5000 • West 1F</button>
+            </div>
+
+            <div class="floorplan-canvas" id="floorplanCanvas">
+              <img id="floorplanImg" src="kadamba-master-layout-hd.jpg" alt="Kadamba Master Layout & Villa Floor Plans">
+            </div>
+
+            <div class="floorplan-caption-bar">
+              <span id="activePlanCaption"><strong>Highlights:</strong> Estates 1–20: Anantha (5,000 SFT) &bull; Estates 21–81: Bhuvi (2,700 SFT) &bull; 800 to 1,402 Sq.Yds. Plots &bull; 40' &amp; 30' Wide Roads</span>
+              <button type="button" onclick="openFloorPlanModal()" style="color: var(--green-primary); font-weight: 800; text-decoration: underline;">
+                Open Fullscreen &rarr;
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Official Price Sheet & Spatial Highlights -->
+          <div class="floorplan-side-stack">
+
+            <!-- Card 1: Official Kadamba Price Sheet -->
+            <div class="side-panel-card gold-panel">
+              <span class="panel-kicker">Official Price Sheet</span>
+              <h3 class="panel-h3">Villa Estates &amp; Payment Plans</h3>
+
+              <table class="tariff-matrix" aria-label="Kadamba Villa Pricing">
+                <thead>
+                  <tr>
+                    <th>Villa Configuration</th>
+                    <th>50 : 50 Plan<br><span style="font-weight:500; opacity:0.85;">(50% Upfront, 50% Loan)</span></th>
+                    <th>20 : 80 Plan<br><span style="font-weight:500; opacity:0.85;">(20% Upfront, 80% Loan)</span></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <span class="villa-tier-name">BHUVI (2,700 Sft)</span>
+                      <span class="villa-tier-sub">Plot: 800 Sq.Yds &bull; Estates 21–81</span>
+                    </td>
+                    <td><span class="price-highlight">₹2.75 Cr</span></td>
+                    <td>₹3.05 Cr</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <span class="villa-tier-name">ANANTHA (5,000 Sft)</span>
+                      <span class="villa-tier-sub">Plot: 800 Sq.Yds &bull; Estates 1–20</span>
+                    </td>
+                    <td><span class="price-highlight">₹3.55 Cr</span></td>
+                    <td>₹3.85 Cr</td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div class="stat-table">
+                <div class="stat-row">
+                  <span class="lbl">Amenities Charges</span>
+                  <span class="val">₹12 Lakhs</span>
+                </div>
+                <div class="stat-row">
+                  <span class="lbl">North-East Facing Premium</span>
+                  <span class="val">₹15 Lakhs</span>
+                </div>
+                <div class="stat-row">
+                  <span class="lbl">East Facing / Corner Premium</span>
+                  <span class="val">₹5 Lakhs</span>
+                </div>
+              </div>
+
+              <div class="terms-note">
+                <strong>Terms:</strong> 5% GST applicable &bull; Upfront payment within <strong>45 days</strong> of booking &bull; 2-Yr Advance Maintenance at registration: <strong>₹15/sq.yd/mo</strong> (2,700 Sft) &amp; <strong>₹20/sq.yd/mo</strong> (5,000 Sft) &bull; Corpus Fund: <strong>₹1,25,000/unit</strong> &bull; Registration &amp; Stamp Duty extra.
+              </div>
+
+              <div style="margin-top: 0.7rem; display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                <button type="button" class="btn-action-mini" style="background: var(--gold-accent); flex: 1;" onclick="openOfferModal()">
+                  <span>View Price Sheet Card</span>
+                </button>
+                <a href="../Kadamba%20Price%20Sheet.pdf" target="_blank" download="Kadamba_Price_Sheet.pdf" class="btn-action-outline" style="background: #ffffff; flex: 1;">
+                  <span>Download PDF</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Card 2: Architectural Spatial Highlights -->
+            <div class="side-panel-card">
+              <span class="panel-kicker">800+ Sq. Yd. Villa Signature</span>
+              <h3 class="panel-h3">Estate Design Highlights</h3>
+              <div class="stat-table">
+                <div class="stat-row">
+                  <span class="lbl">Heart of the Villa</span>
+                  <span class="val">Open-to-Sky Courtyard Theatre</span>
+                </div>
+                <div class="stat-row">
+                  <span class="lbl">Arrival Experience</span>
+                  <span class="val">Fragrance Garden &amp; Koi Pond</span>
+                </div>
+                <div class="stat-row">
+                  <span class="lbl">Private Outdoor Lawn</span>
+                  <span class="val">~24' &times; 60' Party Lawn &amp; Decks</span>
+                </div>
+                <div class="stat-row">
+                  <span class="lbl">Future-Ready Mobility</span>
+                  <span class="val">Reading Zone / Lift Provision</span>
+                </div>
+                <div class="stat-row">
+                  <span class="lbl">Culinary &amp; Parking</span>
+                  <span class="val">Dry + Wet Kitchen &bull; 2-Car Park</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Navigation Action Buttons -->
+        <div class="slide-footer-nav">
+          <button type="button" class="btn-slide-prev" onclick="switchSlide(1)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            <span>Previous: Slide 01 (Overview &amp; Links)</span>
+          </button>
+          <button type="button" class="btn-slide-next" onclick="switchSlide(3)">
+            <span>Next: Slide 03 (Serviced Living, 28+ Amenities &amp; Location)</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         SLIDE 3: CONCIERGE SERVICES, 28+ AMENITIES & SHANKARPALLY LOCATION
+         ======================================================================== -->
+    <section class="pitch-slide" id="slide3View" aria-label="Slide 3: Concierge Services, Amenities & Location">
+      <div class="container">
+
+        <div class="slide-badge-compact">
+          <span class="slide-badge-dot"></span>
+          <span>Slide 03 of 03 &bull; Concierge Living, 28+ Amenities &amp; Location Pitch</span>
+        </div>
+
+        <h2 class="slide-h1">
+          Serviced <span class="green">Concierge Living, 28+ Amenities &amp; Corridor Pitch</span>
+        </h2>
+        <p class="slide-lead-p">
+          Effortless villa ownership backed by hospitality-grade concierge services, seven curated wellness &amp; nature zones, and rapid Western Hyderabad corridor connectivity.
+        </p>
+
+        <!-- 3-Column Executive Sales Pitch Grid -->
+        <div class="slide-3-row">
+
+          <!-- Column 1: Fully Serviced Villa Experience & Investment Pitch -->
+          <div class="column-box">
+            <span class="column-tag">Concierge &amp; Value Pitch</span>
+            <h3 class="column-title">A Fully Serviced Villa Experience</h3>
+            <ul class="why-compact-list">
+              <li>
+                <strong><span class="num">1.</span> Culinary Care:</strong>
+                A refined culinary experience featuring thoughtfully crafted dishes that bring together the warmth of home and the elegance of fine living.
+              </li>
+              <li>
+                <strong><span class="num">2.</span> Dedicated Housekeeping:</strong>
+                Professional housekeeping keeps your 800-sq.-yd. villa effortlessly pristine—ensuring every space is cared for whether you are staying or away.
+              </li>
+              <li>
+                <strong><span class="num">3.</span> Garden &amp; Orchard Curation:</strong>
+                Curate your own organic harvest while the estate team nurtures and maintains your private orchards, lawns, and kitchen gardens year-round.
+              </li>
+              <li>
+                <strong><span class="num">4.</span> Rare Space-Over-Density Asset:</strong>
+                Only <strong>81 estates across 22 acres</strong> (~3.7 villas/acre) vs. typical crowded 10–12 villas/acre gated projects—protecting privacy &amp; long-term land scarcity value.
+              </li>
+              <li>
+                <strong><span class="num">5.</span> Investor-Friendly 50:50 &amp; 20:80 Plans:</strong>
+                Attractive ₹30 Lakh upfront pricing advantage under the 50:50 structure, or low 20% entry capital under the 20:80 loan plan.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 2: 20,000+ Sq. Ft. Clubhouse & 28+ Amenities Across 7 Zones -->
+          <div class="column-box">
+            <span class="column-tag">20,000+ SFT Clubhouse</span>
+            <h3 class="column-title">28+ Amenities Across 7 Zones</h3>
+
+            <div class="zone-card-list">
+              <div class="zone-item">
+                <strong>1. K-Life (20,000+ Sq. Ft. Clubhouse &amp; Leisure)</strong>
+                Swimming Pool, Kids Pool, Mini Golf, Banquet Hall, Guest Suite Rooms, Party Rooms &amp; Party Lawn, Amphitheatre, Library, Cafeteria, Gym, Indoor Sports, Reflexology Pathway, Daily Kitchen &amp; Pantry, Laundry, First Aid Room.
+              </div>
+              <div class="zone-item">
+                <strong>2. Soul Space (Wellness Sanctuary)</strong>
+                Luxury Spa &amp; Sauna, Tranquil Meditation Zone &amp; Fragrant Flower Garden.
+              </div>
+              <div class="zone-item">
+                <strong>3. Miyawaki Forest</strong>
+                Dense native Miyawaki Forest &amp; shaded botanical Forest Trail.
+              </div>
+              <div class="zone-item">
+                <strong>4. Fit Fields (Outdoor Courts)</strong>
+                Pickleball Court, Volleyball Court &amp; Multipurpose Sports Court.
+              </div>
+              <div class="zone-item">
+                <strong>5. Fresh Pick &amp; 6. Happy Tails</strong>
+                Community Fruit Garden / Orchards &amp; experiential Farm Animal Zone.
+              </div>
+              <div class="zone-item">
+                <strong>7. Well Springs</strong>
+                Sustainable Green Services &amp; traditional heritage Well.
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 3: Shankarpally Location & Corridor Connectivity -->
+          <div class="column-box">
+            <span class="column-tag">Western Growth Corridor</span>
+            <h3 class="column-title">Shankarpally Connectivity</h3>
+
+            <div class="route-ribbon">
+              📍 Off <strong>Shankarpally – Chevella Road</strong> &amp; <strong>Existing 150 Ft. Road</strong><br>
+              🛣️ Near Kammeta X Roads, Chevella Junction &amp; Regional Ring Road (RRR)
+            </div>
+
+            <ul class="why-compact-list">
+              <li>
+                <strong>ORR &amp; Financial District Access:</strong>
+                Seamless multi-exit ORR connectivity via <strong>Neopolis (Exit 1A &amp; Exit 1)</strong>, <strong>Radial Road 7 / Mokila (Exit 2)</strong>, <strong>Patancheru (Exit 3)</strong> &amp; <strong>TSPA (Exit 18)</strong> towards Shamshabad Airport.
+              </li>
+              <li>
+                <strong>Top International Schools Corridor:</strong>
+                Close to <strong>Indus International School</strong>, <strong>Acumen International</strong>, <strong>The Quantium International</strong> &amp; <strong>Meluha International School</strong>.
+              </li>
+              <li>
+                <strong>Hospitals &amp; Medical Institutions:</strong>
+                Proximity to <strong>PMR Medical College &amp; Hospital</strong>, <strong>Bhaskara Medical College</strong>, <strong>Pranaah</strong>, <strong>Gayatri</strong> &amp; <strong>Vijaya Hospitals</strong>.
+              </li>
+              <li>
+                <strong>Resort &amp; Lifestyle Neighbourhood:</strong>
+                Surrounded by <strong>Wild Waters</strong>, <strong>Pragathi Resorts</strong>, <strong>Experium Eco Park</strong>, <strong>Allu Studios</strong> &amp; <strong>Mrugavani National Park</strong>.
+              </li>
+            </ul>
+
+            <button type="button" class="btn-action-outline" style="width: 100%; margin-top: 0.65rem; background: #ffffff;" onclick="openRouteModal()">
+              <span>Inspect Location Map &amp; QR Code &rarr;</span>
+            </button>
+          </div>
+
+        </div>
+
+        <!-- Developer Strip: Leonaara Leadership -->
+        <div class="developer-compact-strip">
+          <div class="dev-left-group">
+            <img src="leonaara-logo-badge.png" alt="Leonaara" class="dev-logo-mini">
+            <div class="dev-content-mini">
+              <strong>LEONAARA — Built by a team that values space over density.</strong> Supported by a dedicated team of <strong>23 professionals</strong> across finance, technology, and real estate, united by low-density planning, natural harmony, engineering precision, and transparent operations.
+            </div>
+          </div>
+
+          <div class="dev-metrics-pills">
+            <div class="dev-metric-box">
+              <div class="m-val">25+ Yrs</div>
+              <div class="m-lbl">Leadership</div>
+            </div>
+            <div class="dev-metric-box">
+              <div class="m-val">1 MN+ SFT</div>
+              <div class="m-lbl">Delivered</div>
+            </div>
+            <div class="dev-metric-box">
+              <div class="m-val">560+</div>
+              <div class="m-lbl">Families</div>
+            </div>
+            <div class="dev-metric-box">
+              <div class="m-val">₹1,000+ Cr</div>
+              <div class="m-lbl">Value Created</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation Action Buttons -->
+        <div class="slide-footer-nav">
+          <button type="button" class="btn-slide-prev" onclick="switchSlide(2)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            <span>Previous: Slide 02 (Floor Plans &amp; Price Sheet)</span>
+          </button>
+          <button type="button" class="btn-slide-prev" onclick="switchSlide(1)">
+            <span>Back to Slide 01 (Overview &amp; Links)</span>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================================
+       BOTTOM STATUS BAR
+       ========================================================================== -->
+  <footer class="deck-bottom-bar">
+    <div class="container">
+      <strong>Kadamba by Leonaara</strong> &bull; Shankarpally, Hyderabad &bull; 22 Acres | 81 Estates (800+ Sq. Yds.) &bull; Bhuvi (2,700 SFT) &amp; Anantha (5,000 SFT) &bull; 20,000+ SFT Clubhouse &bull; Starting ₹2.75 Cr*
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       MEDIA MODALS (HD FLOOR PLAN, LOCATION MAP, BROCHURE & PRICE SHEET)
+       ========================================================================== -->
+
+  <!-- 1. Fullscreen HD Floor Plan Modal -->
+  <div class="media-modal" id="floorPlanModal" role="dialog" aria-modal="true" aria-labelledby="floorPlanModalTitle">
+    <div class="media-modal-card" style="max-width: 1120px;">
+      <div class="media-modal-header">
+        <div class="media-modal-title">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+          <span id="floorPlanModalTitle">Kadamba &bull; 22-Acre Master Layout (81 Estates &amp; 7 Amenity Zones)</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 0.6rem;">
+          <a id="floorPlanDownloadBtn" href="kadamba-master-layout-hd.jpg" target="_blank" download class="btn-action-mini" style="padding: 0.4rem 0.95rem; font-size: 0.76rem;">
+            <span>Download HD Plan</span>
+          </a>
+          <button type="button" class="media-modal-close" onclick="closeAllModals()" aria-label="Close floor plan">&times;</button>
+        </div>
+      </div>
+      <div class="media-modal-body" style="background: #e9ece4;">
+        <img id="floorPlanModalImg" src="kadamba-master-layout-hd.jpg" alt="Kadamba HD Floor Plan" style="width: 100%; height: auto; border-radius: 6px;">
+      </div>
+      <div class="media-modal-footer">
+        <span id="floorPlanModalCaption">22 Lush Acres &bull; 81 Exclusive 800+ Sq. Yd. Estates &bull; Bhuvi (2,700 SFT) &amp; Anantha (5,000 SFT)</span>
+        <button type="button" class="btn-action-outline" onclick="closeAllModals()">Close Viewer</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Location Map & QR Code Lightbox Modal -->
+  <div class="media-modal" id="routeModal" role="dialog" aria-modal="true" aria-labelledby="routeModalTitle">
+    <div class="media-modal-card" style="max-width: 920px;">
+      <div class="media-modal-header">
+        <div class="media-modal-title">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span id="routeModalTitle">Kadamba &bull; Shankarpally–Neopolis–Chevella Corridor Location Map</span>
+        </div>
+        <button type="button" class="media-modal-close" onclick="closeAllModals()" aria-label="Close route map">&times;</button>
+      </div>
+      <div class="media-modal-body" style="background: #142618; padding: 1.1rem;">
+        <img src="kadamba-location-map.jpg" alt="Kadamba Corridor Location Map" style="max-height: 62vh; width: auto; border-radius: 8px; border: 1px solid rgba(255,255,255,0.15);">
+        <div style="margin-top: 0.85rem; display: flex; align-items: center; gap: 1rem; background: rgba(255,255,255,0.08); padding: 0.6rem 1rem; border-radius: 10px; color: #e9f0e6; font-size: 0.8rem;">
+          <img src="kadamba-location-qr.png" alt="Scan for Kadamba Google Maps Location" style="width: 64px; height: 64px; border-radius: 6px; background: #fff; padding: 3px;">
+          <div style="text-align: left;">
+            <strong style="color: #f4c87a; display: block;">Official Location QR &amp; Pin</strong>
+            <span>Scan QR or click "Open in Google Maps" to launch turn-by-turn navigation to Kadamba, Shankarpally.</span>
+          </div>
+        </div>
+      </div>
+      <div class="media-modal-footer">
+        <span>Shankarpally–Chevella Corridor (off Existing 150 Ft. Road, near Kammeta X Roads)</span>
+        <a href="https://maps.app.goo.gl/mXdBHEZjEoR8V7b66?g_st=aw" target="_blank" rel="noopener noreferrer" class="btn-action-mini" style="padding: 0.42rem 1.05rem; font-size: 0.78rem;">
+          <span>Open in Google Maps &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Brochure Viewer Modal -->
+  <div class="media-modal" id="brochureModal" role="dialog" aria-modal="true" aria-labelledby="brochureModalTitle">
+    <div class="media-modal-card" style="max-width: 980px;">
+      <div class="media-modal-header">
+        <div class="media-modal-title">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          <span id="brochureModalTitle">Kadamba by Leonaara &bull; Official 13-Page Project Brochure</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 0.65rem;">
+          <a href="../Kadamba.pdf" target="_blank" download="Kadamba_Official_Brochure.pdf" class="btn-action-mini" style="padding: 0.4rem 0.95rem; font-size: 0.76rem;">
+            <span>Download Original PDF</span>
+          </a>
+          <button type="button" class="media-modal-close" onclick="closeAllModals()" aria-label="Close brochure">&times;</button>
+        </div>
+      </div>
+      <div class="media-modal-body" style="background: #eef2eb; padding: 0.5rem;">
+        <iframe id="brochureFrame" src="Kadamba_Brochure_Web.pdf" title="Kadamba Official Brochure" style="width: 100%; height: 72vh; border: none; border-radius: 8px; background: #ffffff;"></iframe>
+      </div>
+      <div class="media-modal-footer">
+        <span>Kadamba Official Brochure &bull; Serviced Living, 28+ Amenities, Bhuvi &amp; Anantha Elevations &amp; Floor Plans</span>
+        <a href="Kadamba_Brochure_Web.pdf" target="_blank" rel="noopener noreferrer" style="color: var(--green-primary); font-weight: 700; text-decoration: underline;">
+          Open in Full Browser Tab &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Official Price Sheet Modal -->
+  <div class="media-modal" id="offerModal" role="dialog" aria-modal="true" aria-labelledby="offerModalTitle">
+    <div class="media-modal-card" style="max-width: 820px;">
+      <div class="media-modal-header" style="background: var(--gold-bg); border-color: var(--gold-border);">
+        <div class="media-modal-title" style="color: var(--gold-accent);">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+          <span id="offerModalTitle">Kadamba &bull; Official Price Sheet (50:50 &amp; 20:80 Payment Plans)</span>
+        </div>
+        <button type="button" class="media-modal-close" onclick="closeAllModals()" aria-label="Close price sheet">&times;</button>
+      </div>
+      <div class="media-modal-body" style="background: #1f241f; padding: 1rem;">
+        <img src="kadamba-price-sheet.jpg" alt="Kadamba Official Price Sheet" style="max-height: 72vh; width: auto; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.4);">
+      </div>
+      <div class="media-modal-footer">
+        <span>Bhuvi (2,700 SFT): ₹2.75 Cr / ₹3.05 Cr &bull; Anantha (5,000 SFT): ₹3.55 Cr / ₹3.85 Cr &bull; 800 Sq. Yds. Plots</span>
+        <a href="../Kadamba%20Price%20Sheet.pdf" target="_blank" download="Kadamba_Official_Price_Sheet.pdf" class="btn-action-mini" style="background: var(--gold-accent); padding: 0.42rem 1.05rem; font-size: 0.78rem;">
+          <span>Download Price Sheet PDF</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       DECK LOGIC (3-SLIDE NAVIGATION, 7-FLOOR-PLAN STUDIO & MODALS)
+       ========================================================================== -->
+  <script>
+    let currentSlide = 1;
+    const totalSlides = 3;
+
+    function switchSlide(slideNum) {
+      if (slideNum < 1 || slideNum > totalSlides) return;
+      currentSlide = slideNum;
+
+      for (let i = 1; i <= totalSlides; i++) {
+        const slideEl = document.getElementById('slide' + i + 'View');
+        const tabEl = document.getElementById('tabBtn' + i);
+        if (i === slideNum) {
+          slideEl.classList.add('active-slide');
+          tabEl.classList.add('active');
+        } else {
+          slideEl.classList.remove('active-slide');
+          tabEl.classList.remove('active');
+        }
+      }
+
+      document.getElementById('btnPrevTop').disabled = (slideNum === 1);
+      document.getElementById('btnNextTop').disabled = (slideNum === totalSlides);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.getElementById('btnPrevTop').addEventListener('click', () => switchSlide(currentSlide - 1));
+    document.getElementById('btnNextTop').addEventListener('click', () => switchSlide(currentSlide + 1));
+
+    // Hero Image Gallery Switcher on Slide 1
+    function setHeroImage(btnEl, imgSrc) {
+      document.getElementById('heroShowcaseImg').src = imgSrc;
+      document.querySelectorAll('.gallery-pill').forEach(p => p.classList.remove('active'));
+      btnEl.classList.add('active');
+    }
+
+    // 7-Floor-Plan Switcher + Zoom & Drag-to-Pan on Slide 2
+    let currentZoom = 100;
+    const fpImg = document.getElementById('floorplanImg');
+    const fpCanvas = document.getElementById('floorplanCanvas');
+    const zoomLabel = document.getElementById('zoomLevelLabel');
+
+    function selectFloorPlan(btnEl, imgSrc, titleText, captionText) {
+      fpImg.src = imgSrc;
+      document.getElementById('activePlanTitle').textContent = titleText;
+      document.getElementById('activePlanCaption').innerHTML = '<strong>Highlights:</strong> ' + captionText;
+
+      // Sync Fullscreen Modal to currently selected plan
+      document.getElementById('floorPlanModalImg').src = imgSrc;
+      document.getElementById('floorPlanModalTitle').textContent = 'Kadamba \u2022 ' + titleText;
+      document.getElementById('floorPlanModalCaption').textContent = captionText;
+      document.getElementById('floorPlanDownloadBtn').href = imgSrc;
+
+      document.querySelectorAll('.fp-tab-pill').forEach(p => p.classList.remove('active'));
+      btnEl.classList.add('active');
+      resetFloorPlanZoom();
+    }
+
+    function zoomFloorPlan(delta) {
+      currentZoom = Math.min(280, Math.max(100, currentZoom + delta));
+      fpImg.style.width = currentZoom + '%';
+      zoomLabel.textContent = currentZoom + '%';
+    }
+
+    function resetFloorPlanZoom() {
+      currentZoom = 100;
+      fpImg.style.width = '100%';
+      zoomLabel.textContent = '100%';
+      fpCanvas.scrollTop = 0;
+      fpCanvas.scrollLeft = 0;
+    }
+
+    // Drag-to-pan inside Floor Plan Canvas
+    let isPanning = false;
+    let startX = 0, startY = 0, scrollL = 0, scrollT = 0;
+    fpCanvas.addEventListener('mousedown', (e) => {
+      isPanning = true;
+      startX = e.pageX - fpCanvas.offsetLeft;
+      startY = e.pageY - fpCanvas.offsetTop;
+      scrollL = fpCanvas.scrollLeft;
+      scrollT = fpCanvas.scrollTop;
+    });
+    window.addEventListener('mouseup', () => { isPanning = false; });
+    fpCanvas.addEventListener('mousemove', (e) => {
+      if (!isPanning) return;
+      e.preventDefault();
+      const x = e.pageX - fpCanvas.offsetLeft;
+      const y = e.pageY - fpCanvas.offsetTop;
+      fpCanvas.scrollLeft = scrollL - (x - startX);
+      fpCanvas.scrollTop = scrollT - (y - startY);
+    });
+
+    // Modals
+    const modals = ['floorPlanModal', 'routeModal', 'brochureModal', 'offerModal'].map(id => document.getElementById(id));
+
+    function openFloorPlanModal() { document.getElementById('floorPlanModal').classList.add('open'); }
+    function openRouteModal() { document.getElementById('routeModal').classList.add('open'); }
+    function openBrochureModal() { document.getElementById('brochureModal').classList.add('open'); }
+    function openOfferModal() { document.getElementById('offerModal').classList.add('open'); }
+
+    function closeAllModals() {
+      modals.forEach(m => m.classList.remove('open'));
+    }
+
+    modals.forEach(modal => {
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeAllModals();
+      });
+    });
+
+    // Keyboard navigation (Left / Right arrow keys & Escape)
+    window.addEventListener('keydown', (e) => {
+      const anyModalOpen = modals.some(m => m.classList.contains('open'));
+      if (e.key === 'Escape') {
+        closeAllModals();
+        return;
+      }
+      if (!anyModalOpen) {
+        if (e.key === 'ArrowRight' || e.key === 'PageDown') {
+          switchSlide(currentSlide + 1);
+        } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+          switchSlide(currentSlide - 1);
+        }
+      }
+    });
+  </script>
+
+</body>
+</html>
